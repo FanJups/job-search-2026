@@ -1,0 +1,28 @@
+# Job application tracker
+
+**Goal:** Secure a contract by 31 January 2027.
+
+**Target roles:** Senior Java Software Engineer · Senior Full Stack Spring & Angular Software Engineer · AI Engineer
+
+**Default CV:** [Senior Java Software Engineer CV](output/pdf/Fanon_Jupkwo_Senior_Java_Software_Engineer_Default_CV_EN.pdf)
+
+## Applications
+
+Add one row per opening. Put the job posting link on the role title and link the exact CV you sent. Use `YYYY-MM-DD` for dates so follow-ups are easy to scan.
+
+| Company | Role / posting | Contact or source | Applied | Status | Next action | Due | CV sent |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | | |
+
+**Status options:** To apply · Applied · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
+
+## Notes
+
+Use this section when an application needs more detail than one row. Copy the block for each role you want to track here.
+
+### Company / role
+
+- **Fit:** Requirements to highlight in the tailored CV.
+- **Terms:** Contract type, location or remote policy, availability, and rate if discussed.
+- **Interview prep:** Relevant HR AI, banking, or open-source examples.
+- **History:** Date and outcome of each meaningful contact or interview.
