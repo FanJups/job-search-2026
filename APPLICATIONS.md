@@ -4,7 +4,7 @@
 
 **Target roles:** Senior Java Software Engineer · Senior Full Stack Spring & Angular Software Engineer · AI Engineer
 
-**Default CV:** [Senior Java Software Engineer CV](output/pdf/Fanon_Jupkwo_Senior_Java_Software_Engineer_Default_CV_EN.pdf)
+**Default CV:** [Senior Java Software Engineer CV](output/pdf/default/Fanon_Jupkwo_Senior_Java_Software_Engineer_CV.pdf)
 
 ## Applications
 
