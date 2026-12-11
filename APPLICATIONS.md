@@ -12,7 +12,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 
 | Company | Role / posting | Contact or source | Applied | Status | Next action | Due | CV sent |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Qim info | Java / Angular opportunities | Louna Maréchal, Nadia Tass, Anaïs D. (LinkedIn) | — | LinkedIn invites sent | Follow up with contacts who accept about remote opportunities from Lisbon | — | — |
+| Qim info | [Développeur Java / Angular](https://www.qiminfo.ch/poste/developpeur-java-angular-2/) | Louna Maréchal, Nadia Tass, Anaïs D. (LinkedIn) | 2026-12-11 | Applied | Follow up about the application and ask about remote work from Lisbon | — | [French CV](output/pdf/qim-info/Fanon_Jupkwo_Developpeur_Java_Angular_Qim_info_FR.pdf) |
 
 **Status options:** To apply · LinkedIn invite sent · Applied · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
@@ -25,6 +25,7 @@ Use this section when an application needs more detail than one row. Copy the bl
 - **Work preference:** Ideally fully remote from Lisbon.
 - **History:** Sent a LinkedIn connection invite to Louna Maréchal on 2026-12-11 about Java / Angular opportunities.
 - **History:** Sent LinkedIn connection invites to Nadia Tass and Anaïs D. on 2026-12-11 about Java / Angular opportunities.
+- **History:** Applied for the Développeur Java / Angular role on 2026-12-11 with the tailored French CV.
 
 ### Company / role
 
