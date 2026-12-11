@@ -12,13 +12,18 @@ Add one row per opening. Put the job posting link on the role title and link the
 
 | Company | Role / posting | Contact or source | Applied | Status | Next action | Due | CV sent |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | | |
+| Qim info | Java / Angular opportunities | Louna Maréchal (LinkedIn) | — | LinkedIn invite sent | Follow up if accepted about remote opportunities from Lisbon | — | — |
 
-**Status options:** To apply · Applied · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
+**Status options:** To apply · LinkedIn invite sent · Applied · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
 ## Notes
 
 Use this section when an application needs more detail than one row. Copy the block for each role you want to track here.
+
+### Qim info / Java / Angular
+
+- **Work preference:** Ideally fully remote from Lisbon.
+- **History:** Sent a LinkedIn connection invite to Louna Maréchal on 2026-12-11 about Java / Angular opportunities.
 
 ### Company / role
 
