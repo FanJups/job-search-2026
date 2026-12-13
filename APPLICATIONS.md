@@ -41,6 +41,7 @@ Use this section when an application needs more detail than one row. Copy the bl
 
 - **History:** Applied and sent the tailored English CV to recruiter Inês Moutinho on 2026-12-13.
 - **Interview:** First interview on Thursday, 2026-12-17 at 14:45 Lisbon time.
+- **Technical interview prep:** Review [Mercury Composable](https://github.com/Accenture/mercury-composable), Accenture’s public Java framework for event-driven applications. Ask the team how they choose between messaging and synchronous REST calls for Belfius Portugal integrations.
 
 ### EnBW / Senior Java Developer
 
