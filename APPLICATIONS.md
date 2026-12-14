@@ -14,7 +14,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Qim info | [Développeur Java / Angular](https://www.qiminfo.ch/poste/developpeur-java-angular-2/) | Louna Maréchal, Nadia Tass, Anaïs D. (LinkedIn) | 2026-12-11 | Applied | Follow up about the application and ask about remote work from Lisbon | — | [French CV](output/pdf/qim-info/previous/Fanon_Jupkwo_Developpeur_Java_Angular_Qim_info_FR.pdf) |
 | Begun | [Open Source Developer](https://app.begun.com/opportunities/open-source-developer-200-hr) | Begun application portal | 2026-12-11 | Applied | Complete setup and take the AI interview | 2026-12-16 (planned) | [Tailored Begun CV](output/pdf/begun/previous/Fanon_Jupkwo_Open_Source_Developer_Begun.pdf) |
-| Accenture / Belfius Portugal | [Application Developer – Java (R00377899)](https://accenture.wd103.myworkdayjobs.com/pt-BR/AccentureCareers/job/Lisbon/Application-Developer---Java_R00377899) | Inês Moutinho (recruiter) | 2026-12-13 | First interview scheduled | Attend first interview | 2026-12-17 14:45 (Lisbon) | [Tailored English CV](output/pdf/accenture/previous/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) |
+| Accenture / Belfius Portugal | [Application Developer – Java (R00377899)](https://accenture.wd103.myworkdayjobs.com/pt-BR/AccentureCareers/job/Lisbon/Application-Developer---Java_R00377899) | Inês Moutinho (recruiter) | 2026-12-13 | First interview scheduled | Attend first interview | 2026-12-17 14:45 (Lisbon) | [Updated CV](output/pdf/accenture/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) / [Original CV](output/pdf/accenture/previous/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) |
 | EnBW | [Senior Java Developer (25756)](https://careers.enbw.com/global/en/job/25756/Senior-Java-Developer-f-m-d) | [Annika Fahrion](https://de.linkedin.com/in/annika-fahrion) (recruiter) | — | To apply | Confirm the posting still accepts applications | — | — |
 | Richemont | [Senior Java / Spring Boot opportunities at R:Tech](https://www.richemont.com/talent/technology-at-richemont/) | João Louzeiro (recruiter) | — | Recruiter outreach planned | Send a LinkedIn invite about Lisbon R:Tech opportunities | — | — |
 | Mapped | [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) | [Jose de Castro](https://www.linkedin.com/in/josedecastro) (CTO, outreach contact) | — | To apply | Apply with the tailored CV | — | — |
@@ -39,7 +39,7 @@ Use this section when an application needs more detail than one row. Copy the bl
 
 ### Accenture / Application Developer – Java
 
-- **History:** Applied and sent the tailored English CV to recruiter Inês Moutinho on 2026-12-13.
+- **History:** Applied and sent the tailored English CV to recruiter Inês Moutinho on 2026-12-13. Sent the updated CV highlighting RAG to Inês on 2026-12-14.
 - **Interview:** First interview on Thursday, 2026-12-17 at 14:45 Lisbon time.
 - **Technical interview prep:** Review [Mercury Composable](https://github.com/Accenture/mercury-composable), Accenture’s public Java framework for event-driven applications. Ask the team how they choose between messaging and synchronous REST calls for Belfius Portugal integrations.
 
