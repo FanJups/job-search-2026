@@ -19,6 +19,10 @@
 9. **Swiss Post** — [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en) · [Tailored CV](output/pdf/swiss-post/Fanon_Jupkwo_Lead_Java_Developer_Swiss_Post.pdf)
 10. **Sky Portugal** — [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171/apply) · [Tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf)
 11. **Volkswagen Group Services** — [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) · [Tailored CV](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Backend_Developer_Volkswagen_Group_Services_25128.pdf)
+12. **Imaginary Cloud** — [Senior Java Spring Developer](https://teamtailor.imaginarycloud.com/jobs/8631905-senior-java-spring-developer) · [Tailored CV](output/pdf/imaginary-cloud/Fanon_Jupkwo_Senior_Java_Spring_Developer_Imaginary_Cloud.pdf)
+13. **BindWorks** — [Senior Java Developer](https://bindworks.pt/career/senior-java-developer/) · [Tailored CV](output/pdf/bindworks/Fanon_Jupkwo_Senior_Java_Developer_BindWorks.pdf)
+14. **ClearOps** — [Full Stack Engineer](https://clearops.jobs.personio.com/job/2890612?language=en#apply) · [Tailored CV](output/pdf/clearops/Fanon_Jupkwo_Full_Stack_Engineer_ClearOps.pdf)
+15. **Wire IT** — [Senior Java Backend Developer](https://wire-it.careers-page.com/jobs/6e9411a6-f4c7-420b-8f2f-2f8e77b11b2c/apply) · [Tailored CV](output/pdf/wire-it/Fanon_Jupkwo_Senior_Java_Backend_Developer_Wire_IT.pdf)
 
 ## Applications
 
