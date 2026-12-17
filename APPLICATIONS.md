@@ -14,12 +14,12 @@ Add one row per opening. Put the job posting link on the role title and link the
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Qim info | [Développeur Java / Angular](https://www.qiminfo.ch/poste/developpeur-java-angular-2/) | Louna Maréchal, Nadia Tass, Anaïs D. (LinkedIn) | 2026-12-11 | Applied | Follow up about the application and ask about remote work from Lisbon | — | [French CV](output/pdf/qim-info/previous/Fanon_Jupkwo_Developpeur_Java_Angular_Qim_info_FR.pdf) |
 | Begun | [Open Source Developer](https://app.begun.com/opportunities/open-source-developer-200-hr) | Begun application portal | 2026-12-11 | AI interview completed | Await Begun follow-up | 2026-12-15 19:00 (Lisbon) | [Tailored Begun CV](output/pdf/begun/previous/Fanon_Jupkwo_Open_Source_Developer_Begun.pdf) |
-| Accenture / Belfius Portugal | [Application Developer – Java (R00377899)](https://accenture.wd103.myworkdayjobs.com/pt-BR/AccentureCareers/job/Lisbon/Application-Developer---Java_R00377899) | Inês Moutinho (recruiter) | 2026-12-13 | First interview scheduled | Prepare for the recruiter interview on 2026-12-16 | 2026-12-17 14:45 (Lisbon) | [Updated CV](output/pdf/accenture/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) / [Original CV](output/pdf/accenture/previous/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) |
+| Accenture / Belfius Portugal | [Application Developer – Java (R00377899)](https://accenture.wd103.myworkdayjobs.com/pt-BR/AccentureCareers/job/Lisbon/Application-Developer---Java_R00377899) | Inês Moutinho (recruiter), Magda Rosado (first interviewer) | 2026-12-13 | First interview completed | Await technical interview scheduling | 2026-12-17 14:45 (Lisbon) | [Updated CV](output/pdf/accenture/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) / [Original CV](output/pdf/accenture/previous/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) |
 | EnBW | [Senior Java Developer (25756)](https://careers.enbw.com/global/en/job/25756) | [Annika Fahrion](https://de.linkedin.com/in/annika-fahrion) (recruiter), Bernardo Sá | 2026-12-16 | Applied | Await EnBW follow-up | — | [Tailored EnBW CV](output/pdf/enbw/Fanon_Jupkwo_Senior_Java_Developer_EnBW_25756.pdf) |
 | Richemont | [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/) | João Louzeiro, Albano Ferreira, [Inês Vilhena](https://www.linkedin.com/in/ines-vilhena/?locale=en), Paola de Abreu Lima Sá | — | Outreach sent | Await replies and review JR136795 | — | — |
 | Mapped | [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) | [Jose de Castro](https://www.linkedin.com/in/josedecastro) (CTO, outreach contact) | — | To apply | Apply with the tailored CV | — | — |
 
-**Status options:** To apply · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
+**Status options:** To apply · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
 ## Notes
 
@@ -40,7 +40,8 @@ Use this section when an application needs more detail than one row. Copy the bl
 ### Accenture / Application Developer – Java
 
 - **History:** Applied and sent the tailored English CV to recruiter Inês Moutinho on 2026-12-13. Sent the updated CV highlighting RAG to Inês on 2026-12-14.
-- **Interview:** First interview on Thursday, 2026-12-17 at 14:45 Lisbon time.
+- **Interview:** Completed the first interview with Magda Rosado on 2026-12-17.
+- **Next stages:** Technical interview, followed by an interview with the Project Manager.
 - **Recruiter interview prep (2026-12-16):** Practice the one-minute intro, the KLx Instant Payments and Verification of Payee example, and why the Accenture / Belfius role is a fit. Use an [Aced Behavioral mock](https://www.aced.io/practice/behavioral-mock-interviews).
 - **Technical interview prep:** Review [Mercury Composable](https://github.com/Accenture/mercury-composable), Accenture’s public Java framework for event-driven applications. Ask the team how they choose between messaging and synchronous REST calls for Belfius Portugal integrations.
 
