@@ -18,6 +18,14 @@ Add one row per opening. Put the job posting link on the role title and link the
 | EnBW | [Senior Java Developer (25756)](https://careers.enbw.com/global/en/job/25756) | [Annika Fahrion](https://de.linkedin.com/in/annika-fahrion) (recruiter), Bernardo Sá | 2026-12-16 | Applied | Await EnBW follow-up | — | [Tailored EnBW CV](output/pdf/enbw/Fanon_Jupkwo_Senior_Java_Developer_EnBW_25756.pdf) |
 | Richemont | [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/) | João Louzeiro, Albano Ferreira, [Inês Vilhena](https://www.linkedin.com/in/ines-vilhena/?locale=en), Paola de Abreu Lima Sá | — | Outreach sent | Await replies and review JR136795 | — | — |
 | Mapped | [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) | [Jose de Castro](https://www.linkedin.com/in/josedecastro) (CTO, outreach contact) | — | To apply | Apply with the tailored CV | — | — |
+| Dellent | [Senior Java Spring Boot Developer](https://dellentconsulting.com/projetos/3406173014/senior-java-spring-boot-developer) | Company careers | — | To apply | Tailor CV for payments and Spring Boot | — | — |
+| Revolut | [Software Engineer (Java)](https://www.revolut.com/careers/apply/530d3bfd-bdca-4390-8f8a-bc88ddc1eb51/) | Company application form | — | To apply | Tailor CV for Java and banking | — | — |
+| Swiss Post | [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en) | Lisbon IT Campus careers | — | To apply | Tailor CV for Java delivery and technical leadership | — | — |
+| Inetum | [Fullstack Developer (Java & Angular)](https://jobs.smartrecruiters.com/Inetum2/744000155445179) | Company careers | — | To apply | Tailor CV for Spring Boot and Angular | — | — |
+| Signicat | [Software Engineer (Java/Kotlin)](https://signicat.teamtailor.com/jobs/8498806-software-engineer-java-kotlin) | Company careers | — | To apply | Tailor CV for digital identity and Java | — | — |
+| Solvay | [AI Engineer](https://careers.solvay.com/job/Portugal-Lisbon-AI-Engineer-%28FMX%29/1379063057/) | Company careers | — | To apply | Tailor CV for RAG and AI deployment | — | — |
+| act digital | [Senior Full Stack (Java & Angular)](https://jobs.smartrecruiters.com/altersolutions/744000041534425-senior-full-stack-java-c-angular-) | Company careers | — | To apply | Review Portuguese requirement and tailor CV | — | — |
+| IRIUM Portugal | [Senior Java Back End](https://iriumportugal.jazz.co/apply/Gq9Pfu7nEt/Java-Back-End) | Company application form | — | To apply | Review salary range before applying | — | — |
 
 **Status options:** To apply · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
