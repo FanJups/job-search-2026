@@ -31,8 +31,15 @@ Add one row per opening. Put the job posting link on the role title and link the
 | Thales | [Senior Java Software Engineer (R0347029)](https://careers.thalesgroup.com/global/en/job/R0347029) | Company careers | — | To apply | Tailor CV for Java 21 and automated testing | — | — |
 | Velv | [Mid/Senior Java Engineer](https://velv.pt/careers) | Company careers | — | To apply | Apply through the careers page | — | — |
 | Syone | [Java / Angular opportunities](https://www.syone.com/lp-recruitment) | Company recruitment page | — | To apply | Send a [spontaneous application](https://www.syone.com/spontaneous-application) | — | — |
+| Adnovum | [Lisbon engineering talent pool](https://www.adnovum.com/careers/working-at-adnovum/portugal) | Portugal careers | — | Talent pool planned | Submit CV for future Lisbon Java / Spring Boot roles | — | — |
+| Zühlke | [Mid Java Fullstack Engineer (React or Angular)](https://zuehlke.wd3.myworkdayjobs.com/en-US/Zuhlke-Careers/job/Java-and-React-Software-Engineer_JR100891) | [Portugal careers](https://www.zuehlke.com/en/careers/locations/portugal) | — | Opening to verify | Confirm the posting still accepts applications and check Porto office attendance | — | — |
+| Sword Group | [Lisbon software engineering opportunities](https://www.sword-group.com/portugal/) | Sword Portugal | — | Recruiter outreach planned | Ask about Java / Spring Boot openings in Lisbon | — | — |
+| Consort Group | [Java Full Stack Developer](https://careers.consort-group.com/jobs/8819534-developer) | Company careers | — | To apply | Apply for the hybrid Lisbon role with a Java / Angular CV | — | — |
+| The Brains | [Swiss client assignments from Portugal](https://www.thebrains.ch/nearshore-it-teams/) | Portugal nearshore team | — | Recruiter outreach planned | Ask about Java / Spring Boot assignments from Lisbon and any office or travel requirements | — | — |
+| Swisscom | [Agentic AI Engineer](https://lisbon.swisscom.com/o/agentic-ai-engineer) | Lisbon careers | — | To apply | Tailor CV around HR AI grounding and evaluation | — | — |
+| Swisscom | [AI Platform Engineer](https://lisbon.swisscom.com/o/ai-platform-engineer) | Lisbon careers | — | To apply | Tailor CV around HR AI deployment and monitoring | — | — |
 
-**Status options:** To apply · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
+**Status options:** To apply · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
 ## Notes
 
