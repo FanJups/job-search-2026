@@ -53,6 +53,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | Swisscom | [AI Platform Engineer](https://lisbon.swisscom.com/o/ai-platform-engineer) | Lisbon careers | — | To apply | Tailor CV around HR AI deployment and monitoring | — | — |
 | Sky Portugal | [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171/apply) | Sky Workday | — | To apply | Apply with the [tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf) | — | — |
 | Natixis in Portugal | [Java, Angular & GCP Tech Lead – IT Payments](https://jobs.smartrecruiters.com/NatixisInPortugal/744000163171478) | Company careers | — | Stretch lead | Review the 9+ years of development and Angular experience, technical leadership, and hands-on GCP requirements | — | — |
+| Volkswagen Group Services | [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) | Company careers | — | To apply | Apply with the [tailored CV](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Backend_Developer_Volkswagen_Group_Services_25128.pdf) | — | — |
 
 **Status options:** To apply · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
