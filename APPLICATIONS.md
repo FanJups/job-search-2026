@@ -64,8 +64,13 @@ Add one row per opening. Put the job posting link on the role title and link the
 | Tideshift | [Remote roles in Portugal for Dutch clients](https://tideshift.pt/it-careers/) | [Annet Timmermans](https://nl.linkedin.com/in/annettimmermans) (Portugal-based outreach) | — | LinkedIn invite sent | Await reply about remote Java / Spring Boot roles with Dutch clients | — | — |
 | Camunda | [Senior Product Builder – Hub](https://jobs.ashbyhq.com/camunda/3782f35c-3c75-4c87-a62b-f3830dccbbd4) | Remote, Portugal eligibility to confirm | — | To apply | Confirm Portugal eligibility and apply with the [tailored CV](output/pdf/camunda/Fanon_Jupkwo_Senior_Product_Builder_Hub_Camunda.pdf) | — | — |
 | Camunda | [Senior Software Engineer, Backend – Data Streaming](https://jobs.ashbyhq.com/camunda/ffd8bcc4-f714-48cc-91a0-ad14e57bde98) | Remote (EMEA), Portugal eligibility to confirm | — | Stretch lead | Confirm Portugal eligibility and assess Java tenure and distributed data requirements | — | — |
+| Capco | [Senior Backend Engineer – Java](https://job-boards.greenhouse.io/capco/jobs/7738221) | London, UK hybrid | — | To apply | Confirm London attendance expectations and tailor CV for Java banking work | — | — |
+| Capgemini Invent | [Java Full Stack Engineer – Senior Consultant](https://careers.capgemini.com/job/London-Java-Senior-Consultant/1277755001/) | London, UK hybrid | — | To apply | Confirm London attendance expectations and tailor CV for Java consulting | — | — |
+| Version 1 | [Java Developer](https://jobs.smartrecruiters.com/version1/744000162022945) | UK hybrid, 2–3 days on-site per week | — | To apply | Confirm the office or client location before applying | — | — |
+| Imaginary Cloud | [Senior Java Spring Developer](https://teamtailor.imaginarycloud.com/jobs/8585252-senior-java-spring-developer) | Fully remote from Portugal | — | To apply | Apply from Lisbon and highlight Spring Boot, PostgreSQL, CI/CD, and observability | — | — |
+| Emergn | [Current opportunities](https://www.emergn.com/opportunities/) | London EMEA HQ and Portugal hiring | — | Monitor | Watch for a remote Java or Spring Boot role open to Portugal-based candidates | — | — |
 
-**Status options:** To apply · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
+**Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
 ## Interview prep tools
 
