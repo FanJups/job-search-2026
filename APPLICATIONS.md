@@ -94,6 +94,7 @@ Use this section when an application needs more detail than one row. Copy the bl
 - **Interview:** Completed the first interview with Magda Rosado on 2026-12-17.
 - **Next stages:** Technical interview, followed by an interview with the Project Manager.
 - **Recruiter interview prep (2026-12-16):** Practice the one-minute intro, the KLx Instant Payments and Verification of Payee example, and why the Accenture / Belfius role is a fit. Use an [Aced Behavioral mock](https://www.aced.io/practice/behavioral-mock-interviews).
+- **Technical mock practice:** Start with an [Aced System Design peer mock](https://www.aced.io/practice/system-design-mock-interviews). Practice designing a Spring Boot instant transfer API with Verification of Payee and a downstream timeout. Explain how to track the transfer, prevent duplicate payments, and test the timeout path. Use [Aced SQL practice](https://www.aced.io/practice) as a second mock if time allows. Rehearse a SOAP / XML / XSD integration walkthrough separately.
 - **Technical interview prep:** Review [Mercury Composable](https://github.com/Accenture/mercury-composable), Accenture’s public Java framework for event-driven applications. Ask the team how they choose between messaging and synchronous REST calls for Belfius Portugal integrations.
 
 ### EnBW / Senior Java Developer
