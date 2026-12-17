@@ -67,6 +67,11 @@ Add one row per opening. Put the job posting link on the role title and link the
 
 **Status options:** To apply · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
+## Interview prep tools
+
+- [Yoodli](https://app.yoodli.ai/home) for spoken interview practice, AI follow-up questions, and feedback on delivery.
+- [Aced](https://www.aced.io/home) for behavioral and technical mock interviews with peers or AI.
+
 ## Notes
 
 Use this section when an application needs more detail than one row. Copy the block for each role you want to track here.
