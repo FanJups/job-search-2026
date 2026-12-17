@@ -6,6 +6,19 @@
 
 **Default CV:** [Senior Java Software Engineer CV](output/pdf/default/Fanon_Jupkwo_Senior_Java_Software_Engineer_CV.pdf)
 
+## Application plan for 2026-12-18
+
+1. **Mapped** — [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b)
+2. **Richemont** — [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/)
+3. **Dellent** — [Senior Java Spring Boot Developer](https://dellentconsulting.com/projetos/3406173014/senior-java-spring-boot-developer)
+4. **Revolut** — [Software Engineer (Java)](https://www.revolut.com/careers/apply/530d3bfd-bdca-4390-8f8a-bc88ddc1eb51/)
+5. **Signicat** — [Software Engineer (Java/Kotlin)](https://signicat.teamtailor.com/jobs/8498806-software-engineer-java-kotlin)
+6. **Inetum** — [Fullstack Developer (Java & Angular)](https://jobs.smartrecruiters.com/Inetum2/744000155445179)
+7. **Consort Group** — [Java Full Stack Developer](https://careers.consort-group.com/jobs/8819534-developer)
+8. **Mercedes-Benz.io** — [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new)
+9. **Swiss Post** — [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en)
+10. **Thales** — [Senior Java Software Engineer (R0347029)](https://careers.thalesgroup.com/global/en/job/R0347029)
+
 ## Applications
 
 Add one row per opening. Put the job posting link on the role title and link the exact CV you sent. Use `YYYY-MM-DD` for dates so follow-ups are easy to scan.
