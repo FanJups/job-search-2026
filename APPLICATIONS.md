@@ -24,6 +24,8 @@
 14. **ClearOps** — [Full Stack Engineer](https://clearops.jobs.personio.com/job/2890612?language=en#apply) · [Tailored CV](output/pdf/clearops/Fanon_Jupkwo_Full_Stack_Engineer_ClearOps.pdf)
 15. **Wire IT** — [Senior Java Backend Developer](https://wire-it.careers-page.com/jobs/6e9411a6-f4c7-420b-8f2f-2f8e77b11b2c/apply) · [Tailored CV](output/pdf/wire-it/Fanon_Jupkwo_Senior_Java_Backend_Developer_Wire_IT.pdf)
 16. **Camunda** — [Senior Product Builder – Hub](https://jobs.ashbyhq.com/camunda/3782f35c-3c75-4c87-a62b-f3830dccbbd4) · [Tailored CV](output/pdf/camunda/Fanon_Jupkwo_Senior_Product_Builder_Hub_Camunda.pdf) · Portugal hiring eligibility still needs confirmation.
+17. **Thales** — [Software Developer (R0347030)](https://careers.thalesgroup.com/global/en/job/R0347030/Software-Developer) · [Existing Thales CV](output/pdf/thales/Fanon_Jupkwo_Senior_Java_Software_Engineer_Thales_R0347029.pdf) · Application form still needs confirmation.
+18. **Thales** — [Software Engineer – Air Traffic Control (R0321870)](https://careers.thalesgroup.com/global/en/job/R0321870/Software-Engineer-Air-Traffic-Control) · [Existing Thales CV](output/pdf/thales/Fanon_Jupkwo_Senior_Java_Software_Engineer_Thales_R0347029.pdf) · Application form still needs confirmation.
 
 ## Applications
 
