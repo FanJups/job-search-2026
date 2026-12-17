@@ -62,6 +62,8 @@ Add one row per opening. Put the job posting link on the role title and link the
 | OpenValue | [Senior Software Engineer (Java / Kotlin / AI / Full stack)](https://www.openvalue.eu/career/) | Netherlands careers lead | — | To apply | Choose a Dutch office and confirm location requirements | — | — |
 | JDriven | [Senior Java Developer](https://conflux.recruitee.com/o/senior-java-developer) | Utrecht, Netherlands local role | — | To apply | Check the client language and office requirements | — | — |
 | Tideshift | [Remote roles in Portugal for Dutch clients](https://tideshift.pt/it-careers/) | [Annet Timmermans](https://nl.linkedin.com/in/annettimmermans) (Portugal-based outreach) | — | LinkedIn invite sent | Await reply about remote Java / Spring Boot roles with Dutch clients | — | — |
+| Camunda | [Senior Product Builder – Hub](https://jobs.ashbyhq.com/camunda/3782f35c-3c75-4c87-a62b-f3830dccbbd4) | Remote, Portugal eligibility to confirm | — | To apply | Confirm Portugal eligibility and apply with the [tailored CV](output/pdf/camunda/Fanon_Jupkwo_Senior_Product_Builder_Hub_Camunda.pdf) | — | — |
+| Camunda | [Senior Software Engineer, Backend – Data Streaming](https://jobs.ashbyhq.com/camunda/ffd8bcc4-f714-48cc-91a0-ad14e57bde98) | Remote (EMEA), Portugal eligibility to confirm | — | Stretch lead | Confirm Portugal eligibility and assess Java tenure and distributed data requirements | — | — |
 
 **Status options:** To apply · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
