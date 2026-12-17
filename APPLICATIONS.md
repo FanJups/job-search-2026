@@ -17,7 +17,7 @@
 7. **Consort Group** — [Java Full Stack Developer](https://careers.consort-group.com/jobs/8819534-developer)
 8. **Mercedes-Benz.io** — [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new)
 9. **Swiss Post** — [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en)
-10. **Thales** — [Senior Java Software Engineer (R0347029)](https://careers.thalesgroup.com/global/en/job/R0347029)
+10. **Sky Portugal** — [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171/apply) · [Tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf)
 
 ## Applications
 
@@ -51,8 +51,10 @@ Add one row per opening. Put the job posting link on the role title and link the
 | The Brains | [Swiss client assignments from Portugal](https://www.thebrains.ch/nearshore-it-teams/) | Portugal nearshore team | — | Recruiter outreach planned | Ask about Java / Spring Boot assignments from Lisbon and any office or travel requirements | — | — |
 | Swisscom | [Agentic AI Engineer](https://lisbon.swisscom.com/o/agentic-ai-engineer) | Lisbon careers | — | To apply | Tailor CV around HR AI grounding and evaluation | — | — |
 | Swisscom | [AI Platform Engineer](https://lisbon.swisscom.com/o/ai-platform-engineer) | Lisbon careers | — | To apply | Tailor CV around HR AI deployment and monitoring | — | — |
+| Sky Portugal | [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171/apply) | Sky Workday | — | To apply | Apply with the [tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf) | — | — |
+| Natixis in Portugal | [Java, Angular & GCP Tech Lead – IT Payments](https://jobs.smartrecruiters.com/NatixisInPortugal/744000163171478) | Company careers | — | Stretch lead | Review the 9+ years of development and Angular experience, technical leadership, and hands-on GCP requirements | — | — |
 
-**Status options:** To apply · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
+**Status options:** To apply · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
 ## Notes
 
