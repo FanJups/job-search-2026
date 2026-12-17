@@ -26,6 +26,11 @@ Add one row per opening. Put the job posting link on the role title and link the
 | Solvay | [AI Engineer](https://careers.solvay.com/job/Portugal-Lisbon-AI-Engineer-%28FMX%29/1379063057/) | Company careers | — | To apply | Tailor CV for RAG and AI deployment | — | — |
 | act digital | [Senior Full Stack (Java & Angular)](https://jobs.smartrecruiters.com/altersolutions/744000041534425-senior-full-stack-java-c-angular-) | Company careers | — | To apply | Review Portuguese requirement and tailor CV | — | — |
 | IRIUM Portugal | [Senior Java Back End](https://iriumportugal.jazz.co/apply/Gq9Pfu7nEt/Java-Back-End) | Company application form | — | To apply | Review salary range before applying | — | — |
+| Mercedes-Benz.io | [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new) | Company application form | — | To apply | Tailor CV for Java and Spring backend work | — | — |
+| Volkswagen Digital Solutions | [Integration Engineer – Enterprise Integration (AI)](https://jobs.eu.lever.co/vwgds/b144886c-9111-487f-9b52-8d164ef8201b/apply) | Company application form | — | To apply | Tailor CV for mainframe integration and applied AI | — | — |
+| Thales | [Senior Java Software Engineer (R0347029)](https://careers.thalesgroup.com/global/en/job/R0347029) | Company careers | — | To apply | Tailor CV for Java 21 and automated testing | — | — |
+| Velv | [Mid/Senior Java Engineer](https://velv.pt/careers) | Company careers | — | To apply | Apply through the careers page | — | — |
+| Syone | [Java / Angular opportunities](https://www.syone.com/lp-recruitment) | Company recruitment page | — | To apply | Send a [spontaneous application](https://www.syone.com/spontaneous-application) | — | — |
 
 **Status options:** To apply · Recruiter outreach planned · LinkedIn invite sent · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
