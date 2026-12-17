@@ -18,6 +18,7 @@
 8. **Mercedes-Benz.io** — [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new) · [Tailored CV](output/pdf/mercedes-benz-io/Fanon_Jupkwo_Backend_Engineer_Mercedes_Benz_io.pdf)
 9. **Swiss Post** — [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en) · [Tailored CV](output/pdf/swiss-post/Fanon_Jupkwo_Lead_Java_Developer_Swiss_Post.pdf)
 10. **Sky Portugal** — [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171/apply) · [Tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf)
+11. **Volkswagen Group Services** — [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) · [Tailored CV](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Backend_Developer_Volkswagen_Group_Services_25128.pdf)
 
 ## Applications
 
