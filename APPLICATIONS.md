@@ -8,15 +8,15 @@
 
 ## Application plan for 2026-12-18
 
-1. **Mapped** — [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b)
-2. **Richemont** — [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/)
-3. **Dellent** — [Senior Java Spring Boot Developer](https://dellentconsulting.com/projetos/3406173014/senior-java-spring-boot-developer)
-4. **Revolut** — [Software Engineer (Java)](https://www.revolut.com/careers/apply/530d3bfd-bdca-4390-8f8a-bc88ddc1eb51/)
-5. **Signicat** — [Software Engineer (Java/Kotlin)](https://signicat.teamtailor.com/jobs/8498806-software-engineer-java-kotlin)
-6. **Inetum** — [Fullstack Developer (Java & Angular)](https://jobs.smartrecruiters.com/Inetum2/744000155445179)
-7. **Consort Group** — [Java Full Stack Developer](https://careers.consort-group.com/jobs/8819534-developer)
-8. **Mercedes-Benz.io** — [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new)
-9. **Swiss Post** — [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en)
+1. **Mapped** — [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) · [Tailored CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf)
+2. **Richemont** — [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/) · [Tailored CV](output/pdf/richemont/Fanon_Jupkwo_Senior_Java_Software_Engineer_Richemont.pdf)
+3. **Dellent** — [Senior Java Spring Boot Developer](https://dellentconsulting.com/projetos/3406173014/senior-java-spring-boot-developer) · [Tailored CV](output/pdf/dellent/Fanon_Jupkwo_Senior_Java_Spring_Boot_Developer_Dellent.pdf)
+4. **Revolut** — [Software Engineer (Java)](https://www.revolut.com/careers/apply/530d3bfd-bdca-4390-8f8a-bc88ddc1eb51/) · [Tailored CV](output/pdf/revolut/Fanon_Jupkwo_Software_Engineer_Java_Revolut.pdf)
+5. **Signicat** — [Software Engineer (Java/Kotlin)](https://signicat.teamtailor.com/jobs/8498806-software-engineer-java-kotlin) · [Tailored CV](output/pdf/signicat/Fanon_Jupkwo_Software_Engineer_Java_Signicat.pdf)
+6. **Inetum** — [Fullstack Developer (Java & Angular)](https://jobs.smartrecruiters.com/Inetum2/744000155445179) · [Tailored CV](output/pdf/inetum/Fanon_Jupkwo_Fullstack_Developer_Java_Angular_Inetum.pdf)
+7. **Consort Group** — [Java Full Stack Developer](https://careers.consort-group.com/jobs/8819534-developer) · [Tailored CV](output/pdf/consort-group/Fanon_Jupkwo_Java_Full_Stack_Developer_Consort_Group.pdf)
+8. **Mercedes-Benz.io** — [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new) · [Tailored CV](output/pdf/mercedes-benz-io/Fanon_Jupkwo_Backend_Engineer_Mercedes_Benz_io.pdf)
+9. **Swiss Post** — [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en) · [Tailored CV](output/pdf/swiss-post/Fanon_Jupkwo_Lead_Java_Developer_Swiss_Post.pdf)
 10. **Sky Portugal** — [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171/apply) · [Tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf)
 
 ## Applications
