@@ -34,7 +34,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | # | Company | Role / posting | Contact or source | Applied | Status | Next action | Due | CV sent |
 | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Qim info | [Développeur Java / Angular](https://www.qiminfo.ch/poste/developpeur-java-angular-2/) | Louna Maréchal, Nadia Tass, Anaïs D. (LinkedIn) | 2026-12-11 | Applied | Follow up about the application and ask about remote work from Lisbon | — | [French CV](output/pdf/qim-info/previous/Fanon_Jupkwo_Developpeur_Java_Angular_Qim_info_FR.pdf) |
-| 2 | Begun | [Open Source Developer](https://app.begun.com/opportunities/open-source-developer-200-hr) | Begun application portal | 2026-12-11 | AI interview completed | Await Begun follow-up | 2026-12-15 19:00 (Lisbon) | [Tailored Begun CV](output/pdf/begun/previous/Fanon_Jupkwo_Open_Source_Developer_Begun.pdf) |
+| 2 | Begun | [Open Source Developer](https://app.begun.com/opportunities/open-source-developer-200-hr) | Begun application portal | 2026-12-11 | Rejected | Not selected after the AI interview. Outcome reported on 2026-12-19 | — | [Tailored Begun CV](output/pdf/begun/previous/Fanon_Jupkwo_Open_Source_Developer_Begun.pdf) |
 | 3 | Terac | [Software Engineers – Paid Interview on AI Coding Tools](https://terac.com/opportunities/hq8LLiguTSnsVj3y) | Remote, $63 one-time for a study of about 30 minutes. Portugal eligibility to confirm | — | To apply | Confirm Portugal eligibility during screening and prepare Codex examples from HR AI | — | — |
 | 4 | Alignerr | [Coding Expert – Java](https://www.alignerr.com/jobs/df92babe-100e-4020-a441-c9b9a9900f0e) | Remote, asynchronous freelance work. Advertised $20–$120/hour | — | To apply | Confirm Portugal project availability and the project-specific rate | — | — |
 | 5 | Mercor | [Open Source Maintainer / Core Contributor – Software Engineer](https://work.mercor.com/explore?listingId=list_AAABoZ5Af5H0GMoyXaBBDKW2) | Remote across Europe, $150/hour, 30–40 hours/week. AI training exclusivity applies during the contract | — | Stretch lead | Check recent maintainer or core contributor activity against the eligibility criteria and assess the time commitment | — | — |
@@ -131,7 +131,7 @@ Use this section when an application needs more detail than one row. Copy the bl
 ### Begun / Open Source Developer
 
 - **History:** Submitted the tailored CV on 2026-12-11. The portal confirmed submission and said the review outcome would follow by email. The profile claim is complete.
-- **AI interview:** Completed on Tuesday, 2026-12-15 at 19:00 Lisbon time. Questions were similar to the practice questions. Awaiting follow-up.
+- **AI interview:** Completed on Tuesday, 2026-12-15 at 19:00 Lisbon time. Questions were similar to the practice questions. Begun did not select me.
 
 ### Accenture / Application Developer – Java
 
