@@ -8,7 +8,7 @@
 
 ## Application plan for 2026-12-18
 
-1. **Mapped** — [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) · [Tailored CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf)
+1. **Mapped** — [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) · [Tailored CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf) · Applied 2026-12-19
 2. **Richemont** — [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/) · [Tailored CV](output/pdf/richemont/Fanon_Jupkwo_Senior_Java_Software_Engineer_Richemont.pdf)
 3. **Dellent** — [Senior Java Spring Boot Developer](https://dellentconsulting.com/projetos/3406173014/senior-java-spring-boot-developer) · [Tailored CV](output/pdf/dellent/Fanon_Jupkwo_Senior_Java_Spring_Boot_Developer_Dellent.pdf)
 4. **Revolut** — [Software Engineer (Java)](https://www.revolut.com/careers/apply/530d3bfd-bdca-4390-8f8a-bc88ddc1eb51/) · [Tailored CV](output/pdf/revolut/Fanon_Jupkwo_Software_Engineer_Java_Revolut.pdf)
@@ -42,7 +42,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 7 | Accenture / Belfius Portugal | [Application Developer – Java (R00377899)](https://accenture.wd103.myworkdayjobs.com/pt-BR/AccentureCareers/job/Lisbon/Application-Developer---Java_R00377899) | Inês Moutinho (recruiter), Magda Rosado (first interviewer) | 2026-12-13 | First interview completed | Await technical interview scheduling | 2026-12-17 14:45 (Lisbon) | [Updated CV](output/pdf/accenture/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) / [Original CV](output/pdf/accenture/previous/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) |
 | 8 | EnBW | [Senior Java Developer (25756)](https://careers.enbw.com/global/en/job/25756) | [Annika Fahrion](https://de.linkedin.com/in/annika-fahrion) (recruiter), Bernardo Sá | 2026-12-16 | Applied | Await EnBW follow-up | — | [Tailored EnBW CV](output/pdf/enbw/Fanon_Jupkwo_Senior_Java_Developer_EnBW_25756.pdf) |
 | 9 | Richemont | [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/) | João Louzeiro, Albano Ferreira, [Inês Vilhena](https://www.linkedin.com/in/ines-vilhena/?locale=en), Paola de Abreu Lima Sá | — | Outreach sent | Await replies and review JR136795 | — | — |
-| 10 | Mapped | [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) | [Jose de Castro](https://www.linkedin.com/in/josedecastro) (CTO, outreach contact). Lisbon (hybrid), €60,000–€80,000/year | — | To apply | Apply with the tailored CV | — | — |
+| 10 | Mapped | [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) | [Jose de Castro](https://www.linkedin.com/in/josedecastro) (CTO, outreach contact). Lisbon (hybrid), €60,000–€80,000/year | 2026-12-19 | Applied | Await reply | — | [Tailored CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf) · [Cover letter](output/pdf/mapped/Fanon_Jupkwo_Cover_Letter_Mapped.pdf) |
 | 11 | Dellent | [Senior Java Spring Boot Developer](https://dellentconsulting.com/projetos/3406173014/senior-java-spring-boot-developer) | Company careers | — | To apply | Tailor CV for payments and Spring Boot | — | — |
 | 12 | Revolut | [Software Engineer (Java)](https://www.revolut.com/careers/apply/530d3bfd-bdca-4390-8f8a-bc88ddc1eb51/) | Company application form | — | To apply | Tailor CV for Java and banking | — | — |
 | 13 | Swiss Post | [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en) | Lisbon IT Campus careers | — | To apply | Tailor CV for Java delivery and technical leadership | — | — |
@@ -153,7 +153,7 @@ Use this section when an application needs more detail than one row. Copy the bl
 
 ### Mapped / Senior Java Software Engineer
 
-- **CV prepared:** [Tailored Mapped CV](output/pdf/mapped/previous/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf)
+- **Application:** Applied on 2026-12-19 with the [tailored Mapped CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf) and [cover letter](output/pdf/mapped/Fanon_Jupkwo_Cover_Letter_Mapped.pdf).
 
 ### Company / role
 
