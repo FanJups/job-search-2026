@@ -26,19 +26,19 @@
 16. **Camunda** — [Senior Software Engineer, Backend – Data Streaming](https://camunda.com/careers/all-jobs/?ashby_jid=ffd8bcc4-f714-48cc-91a0-ad14e57bde98#jobs) · [Apply](https://jobs.ashbyhq.com/camunda/ffd8bcc4-f714-48cc-91a0-ad14e57bde98) · [Tailored CV](output/pdf/camunda/Fanon_Jupkwo_Senior_Backend_Engineer_Data_Streaming_Camunda.pdf) · Applied. Camunda can hire in Portugal.
 17. **Thales** — [Software Developer (R0347030)](https://careers.thalesgroup.com/global/en/job/R0347030/Software-Developer) · [Existing Thales CV](output/pdf/thales/Fanon_Jupkwo_Senior_Java_Software_Engineer_Thales_R0347029.pdf) · Appears open on LinkedIn. Thales application form still needs confirmation.
 18. **Thales** — [Software Engineer – Air Traffic Control (R0321870)](https://careers.thalesgroup.com/global/en/job/R0321870/Software-Engineer-Air-Traffic-Control) · [Existing Thales CV](output/pdf/thales/Fanon_Jupkwo_Senior_Java_Software_Engineer_Thales_R0347029.pdf) · Appears open on LinkedIn. Thales application form still needs confirmation.
-19. **Riskified** — [Senior Backend Engineer – Connect Team](https://www.riskified.com/job-description/?gh_jid=8443767002) · To apply
-20. **Meld** — [Senior Software Engineer – Backend](https://www.meld.io/careers) · To apply
+19. **Riskified** — [Senior Backend Engineer – Connect Team](https://www.riskified.com/job-description/?gh_jid=8443767002) · [Tailored CV](output/pdf/riskified/Fanon_Jupkwo_Senior_Backend_Engineer_Connect_Team_Riskified.pdf) · To apply
+20. **Meld** — [Senior Software Engineer – Backend](https://www.meld.io/careers) · [Tailored CV](output/pdf/meld/Fanon_Jupkwo_Senior_Backend_Software_Engineer_Meld.pdf) · To apply
 21. **Zego** — [Lead Backend Engineer – Portugal](https://jobs.ashbyhq.com/zego/28ef3815-e843-40ea-9b09-974a4e2eb9df) · Stretch lead
 22. **Iterable** — [Software Engineer II](https://jobs.ashbyhq.com/iterable/3eef762a-0d4e-4a0e-937e-36dfbc3c8dad) · Stretch lead
 23. **Euphoric Global** — [Software Engineer (Applied AI)](https://jobs.ashbyhq.com/euphoric/4a2e6a4d-1e33-4ffd-8d3b-ab9f68900acf/) · Stretch lead
-24. **Körber** — [Senior Java Backend Engineer – Kafka & Streaming (9764)](https://jobs.koerber.com/supplychain/job/Alg%C3%A9s-Analytics-Expert/1399426033/) · To apply
-25. **Ashby** — [Senior Software Engineer, Product Engineering – EU](https://jobs.ashbyhq.com/ashby/3b9b0141-86e7-46b2-b6b4-ed039b84cdc4) · To apply
+24. **Körber** — [Senior Java Backend Engineer – Kafka & Streaming (9764)](https://jobs.koerber.com/supplychain/job/Alg%C3%A9s-Analytics-Expert/1399426033/) · [Tailored CV](output/pdf/koerber/Fanon_Jupkwo_Senior_Java_Backend_Engineer_9764_Koerber.pdf) · To apply
+25. **Ashby** — [Senior Software Engineer, Product Engineering – EU](https://jobs.ashbyhq.com/ashby/3b9b0141-86e7-46b2-b6b4-ed039b84cdc4) · [Tailored CV](output/pdf/ashby/Fanon_Jupkwo_Senior_Software_Engineer_Product_Engineering_Ashby.pdf) · To apply
 26. **Lively** — [Senior Software Engineer (Backend) – Portugal](https://job-boards.greenhouse.io/lively43/jobs/6234942004) · Stretch lead
 27. **Coder** — [Software Engineer (Enterprise Experience, Backend)](https://jobs.ashbyhq.com/Coder/8d76dce2-97f7-413e-a93e-9e3f0ba8d259/) · Stretch lead
 28. **Salsify** — [Senior Full Stack Software Engineer](https://www.salsify.com/careers/current-listings?gh_jid=8990920002) · Stretch lead
-29. **Feedzai** — [Senior Software Engineer – Product](https://careers.feedzai.com/job_description/?gh_jid=8124467) · To apply
-30. **Thought Machine** — [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) · To apply
-31. **Mindera** — [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) · To apply
+29. **Feedzai** — [Senior Software Engineer – Product](https://careers.feedzai.com/job_description/?gh_jid=8124467) · [Tailored CV](output/pdf/feedzai/Fanon_Jupkwo_Senior_Software_Engineer_Product_Feedzai.pdf) · To apply
+30. **Thought Machine** — [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) · [Tailored CV](output/pdf/thought-machine/Fanon_Jupkwo_Senior_Back_End_Engineer_Thought_Machine.pdf) · To apply
+31. **Mindera** — [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) · [Tailored CV](output/pdf/mindera/Fanon_Jupkwo_Senior_Java_Backend_Developer_Mindera.pdf) · To apply
 32. **Mastercard** — [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) · Opening to verify
 33. **npv labs / Split Pay** — [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) · Stretch lead
 
