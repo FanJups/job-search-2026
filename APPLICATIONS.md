@@ -13,14 +13,14 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Metric | Count |
 | --- | ---: |
 | Tracked openings and leads | 92 |
-| Applications submitted | 25 |
-| Ongoing processes | 24 |
+| Applications submitted | 26 |
+| Ongoing processes | 25 |
 | Awaiting a response after applying | 22 |
-| At interview stage | 2 |
+| At interview stage | 3 |
 | Open offers | 0 |
 | Finished processes | 1 |
 | Closed before applying | 5 |
-| To apply | 31 |
+| To apply | 30 |
 
 ## Application plan for 2026-12-18
 
@@ -68,7 +68,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 2 | Begun | [Open Source Developer](https://app.begun.com/opportunities/open-source-developer-200-hr) | Begun application portal | 2026-12-11 | Rejected | Not selected after the AI interview. Outcome reported on 2026-12-19 | — | [Tailored Begun CV](output/pdf/begun/previous/Fanon_Jupkwo_Open_Source_Developer_Begun.pdf) |
 | 3 | Terac | [Software Engineers – Paid Interview on AI Coding Tools](https://terac.com/opportunities/hq8LLiguTSnsVj3y) | Remote, $63 one-time for a study of about 30 minutes. Portugal eligibility to confirm | — | To apply | Confirm Portugal eligibility during screening and prepare Codex examples from HR AI | — | — |
 | 4 | Alignerr | [Coding Expert – Java](https://www.alignerr.com/jobs/df92babe-100e-4020-a441-c9b9a9900f0e) | Remote, asynchronous freelance work. Advertised $20–$120/hour | — | To apply | Confirm Portugal project availability and the project-specific rate | — | — |
-| 5 | Mercor | [Open Source Maintainer / Core Contributor – Software Engineer](https://work.mercor.com/explore?listingId=list_AAABoZ5Af5H0GMoyXaBBDKW2) | Remote across Europe, $150/hour, 30–40 hours/week. AI training exclusivity applies during the contract | — | To apply | [Nnaemeka Anyadike](https://www.linkedin.com/in/ACoAAFjpWE0BkixBlCrwf5hGC1L5SKcefWqaGvw), Mercor recruiter, invited me to apply. Portfolio order [JUnit Pioneer](https://github.com/junit-pioneer/junit-pioneer/pull/819) (authored display-name generator), [Pi4J](https://github.com/Pi4J/pi4j/pull/612) (Maven 4 migration), [OSS Cameroon js-generator](https://github.com/osscameroon/js-generator) (co-development and maintenance), [NevGiU HR AI](https://github.com/NevGiU-AI/hr-ai) (project ownership), and [Google Mug](https://github.com/google/mug) (Maven build contributions). [GitHub profile](https://github.com/FanJups) for additional contributions. Check repository eligibility, starting with Pi4J, and confirm the 30–40 hour commitment. [Tailored Mercor CV](output/pdf/mercor/Fanon_Jupkwo_Open_Source_Software_Engineer_Mercor.pdf) | — | — |
+| 5 | Mercor | [Open Source Maintainer / Core Contributor – Software Engineer](https://work.mercor.com/explore?listingId=list_AAABoZ5Af5H0GMoyXaBBDKW2) | Remote across Europe, $150/hour, 30–40 hours/week. AI training exclusivity applies during the contract | 2026-12-22 | First interview completed | [Nnaemeka Anyadike](https://www.linkedin.com/in/ACoAAFjpWE0BkixBlCrwf5hGC1L5SKcefWqaGvw), Mercor recruiter, invited me to apply. Applied and completed the initial interview on 2026-12-22. Await next steps. Portfolio order [JUnit Pioneer](https://github.com/junit-pioneer/junit-pioneer/pull/819) (authored display-name generator), [Pi4J](https://github.com/Pi4J/pi4j/pull/612) (Maven 4 migration), [OSS Cameroon js-generator](https://github.com/osscameroon/js-generator) (co-development and maintenance), [NevGiU HR AI repository](https://github.com/NevGiU-AI/hr-ai) and [https://hr.nevgiuai.com/](https://hr.nevgiuai.com/) (project ownership), and [Google Mug](https://github.com/google/mug) (Maven build contributions). [GitHub profile](https://github.com/FanJups) for additional contributions. Repository eligibility and the 30–40 hour commitment remain to be confirmed. [Tailored Mercor CV](output/pdf/mercor/Fanon_Jupkwo_Open_Source_Software_Engineer_Mercor.pdf) | — | — |
 | 6 | Mercor | [Software Engineering Expert Network](https://work.mercor.com/explore?listingId=list_AAABoKOP6g9ZUjU9LdNBCqS7) | Remote talent pool. Past projects advertised $70–$150/hour. Rates and hours vary by assignment | — | Talent pool planned | Join the Java and backend evaluation pool and complete the screening interview | — | — |
 | 7 | Accenture / Belfius Portugal | [Application Developer – Java (R00377899)](https://accenture.wd103.myworkdayjobs.com/pt-BR/AccentureCareers/job/Lisbon/Application-Developer---Java_R00377899) | Inês Moutinho (recruiter), Magda Rosado (first interviewer) | 2026-12-13 | First interview completed | Await technical interview scheduling | 2026-12-17 14:45 (Lisbon) | [Updated CV](output/pdf/accenture/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) / [Original CV](output/pdf/accenture/previous/Fanon_Jupkwo_Application_Developer_Java_Accenture_R00377899_EN.pdf) |
 | 8 | EnBW | [Senior Java Developer (25756)](https://careers.enbw.com/global/en/job/25756) | [Annika Fahrion](https://de.linkedin.com/in/annika-fahrion) (recruiter), Bernardo Sá | 2026-12-16 | Applied | Await EnBW follow-up | — | [Tailored EnBW CV](output/pdf/enbw/Fanon_Jupkwo_Senior_Java_Developer_EnBW_25756.pdf) |
