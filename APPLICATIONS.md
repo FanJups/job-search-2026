@@ -6,6 +6,22 @@
 
 **Default CV:** [Senior Java Software Engineer CV](output/pdf/default/Fanon_Jupkwo_Senior_Java_Software_Engineer_CV.pdf)
 
+## Application statistics
+
+Calculated from the Applications table, one row per opening. Ongoing processes include applications awaiting a response. Finished processes count submitted applications with a terminal outcome.
+
+| Metric | Count |
+| --- | ---: |
+| Tracked openings and leads | 92 |
+| Applications submitted | 24 |
+| Ongoing processes | 23 |
+| Awaiting a response after applying | 21 |
+| At interview stage | 2 |
+| Open offers | 0 |
+| Finished processes | 1 |
+| Closed before applying | 4 |
+| To apply | 31 |
+
 ## Application plan for 2026-12-18
 
 1. **Mapped** — [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) · [Tailored CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf) · Applied 2026-12-19
@@ -37,7 +53,7 @@
 27. **Coder** — [Software Engineer (Enterprise Experience, Backend)](https://jobs.ashbyhq.com/Coder/8d76dce2-97f7-413e-a93e-9e3f0ba8d259/) · Stretch lead
 28. **Salsify** — [Senior Full Stack Software Engineer](https://www.salsify.com/careers/current-listings?gh_jid=8990920002) · Stretch lead
 29. **Feedzai** — [Senior Software Engineer – Product](https://careers.feedzai.com/job_description/?gh_jid=8124467) · [Tailored CV](output/pdf/feedzai/Fanon_Jupkwo_Senior_Software_Engineer_Product_Feedzai.pdf) · [PDF cover letter](output/pdf/feedzai/Fanon_Jupkwo_Cover_Letter_Feedzai.pdf) · Applied 2026-12-21
-30. **Thought Machine** — [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) · [Tailored CV](output/pdf/thought-machine/Fanon_Jupkwo_Senior_Back_End_Engineer_Thought_Machine.pdf) · To apply
+30. **Thought Machine** — [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) · [Tailored CV](output/pdf/thought-machine/Fanon_Jupkwo_Senior_Back_End_Engineer_Thought_Machine.pdf) · [PDF cover letter](output/pdf/thought-machine/Fanon_Jupkwo_Cover_Letter_Thought_Machine.pdf) · Applied 2026-12-22
 31. **Mindera** — [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) · [Tailored CV](output/pdf/mindera/Fanon_Jupkwo_Senior_Java_Backend_Developer_Mindera.pdf) · To apply
 32. **Mastercard** — [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) · Opening to verify
 33. **npv labs / Split Pay** — [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) · Stretch lead
@@ -136,7 +152,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 86 | Coder | [Software Engineer (Enterprise Experience, Backend)](https://jobs.ashbyhq.com/Coder/8d76dce2-97f7-413e-a93e-9e3f0ba8d259/) | Remote, Europe. Published international range US$119,000–US$140,000/year plus equity and bonus | — | Stretch lead | Assess the stack and P2 level. Confirm the Portugal-specific compensation | — | — |
 | 87 | Salsify | [Senior Full Stack Software Engineer](https://www.salsify.com/careers/current-listings?gh_jid=8990920002) | Remote from Portugal. €66,000–€68,000/year [reported from the posting](https://hiretik.com/jobs/4687e2cd-8780-4e7f-a462-7dd868da338b) | — | Stretch lead | Assess the Ruby on Rails and React requirements | — | — |
 | 88 | Feedzai | [Senior Software Engineer – Product](https://careers.feedzai.com/job_description/?gh_jid=8124467) | [Margarida Gato](https://pt.linkedin.com/in/margarida-gato) (Senior Tech Recruiter). Remote, Portugal. Employer range undisclosed. [Levels.fyi](https://www.levels.fyi/companies/feedzai/salaries/software-engineer/locations/portugal) reports about €71,000 average annual total compensation for senior engineers in Portugal | 2026-12-21 | Applied | Submitted the tailored CV and PDF cover letter. Already connected with Margarida on LinkedIn. Sent her a message mentioning my application for the Senior Software Engineer – Product role and my instant payments work at LCL. Await response | — | [Tailored CV](output/pdf/feedzai/Fanon_Jupkwo_Senior_Software_Engineer_Product_Feedzai.pdf) · [PDF cover letter](output/pdf/feedzai/Fanon_Jupkwo_Cover_Letter_Feedzai.pdf) |
-| 89 | Thought Machine | [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) | Hybrid, Lisbon. €75,000–€100,000/year posted | — | To apply | Highlight banking, Kubernetes and PostgreSQL. The posting prefers Go or Python | — | — |
+| 89 | Thought Machine | [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) | Hybrid, Lisbon. €75,000–€100,000/year posted | 2026-12-22 | Applied | Submitted the tailored CV and PDF cover letter. Await response | — | [Tailored CV](output/pdf/thought-machine/Fanon_Jupkwo_Senior_Back_End_Engineer_Thought_Machine.pdf) · [PDF cover letter](output/pdf/thought-machine/Fanon_Jupkwo_Cover_Letter_Thought_Machine.pdf) |
 | 90 | Mindera | [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) | Remote from Portugal. Salary undisclosed | — | To apply | Highlight Java 17/21, Spring Boot, REST APIs and microservices | — | — |
 | 91 | Mastercard | [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) | Lisbon. Work arrangement and salary undisclosed | — | Opening to verify | Confirm the posting still accepts applications and check the office schedule | — | — |
 | 92 | npv labs / Split Pay | [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) | On-site, Lisbon. €80,000–€140,000/year posted, equity negotiable | — | Stretch lead | Assess the on-site setup and Python/Django stack. The posting accepts prior experience in any backend language | — | — |
