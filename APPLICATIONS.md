@@ -19,7 +19,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | At interview stage | 2 |
 | Open offers | 0 |
 | Finished processes | 1 |
-| Closed before applying | 4 |
+| Closed before applying | 5 |
 | To apply | 30 |
 
 ## Application plan for 2026-12-18
@@ -56,7 +56,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 30. **Thought Machine** — [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) · [Tailored CV](output/pdf/thought-machine/Fanon_Jupkwo_Senior_Back_End_Engineer_Thought_Machine.pdf) · [PDF cover letter](output/pdf/thought-machine/Fanon_Jupkwo_Cover_Letter_Thought_Machine.pdf) · Applied 2026-12-22
 31. **Mindera** — [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) · [Tailored CV](output/pdf/mindera/Fanon_Jupkwo_Senior_Java_Backend_Developer_Mindera.pdf) · [PDF cover letter](output/pdf/mindera/Fanon_Jupkwo_Cover_Letter_Mindera.pdf) · Applied 2026-12-22
 32. **Mastercard** — [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) · Opening to verify
-33. **npv labs / Split Pay** — [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) · Stretch lead
+33. **npv labs / Split Pay** — [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) · Closed. Posting unavailable. Originally on-site in Lisbon.
 
 ## Applications
 
@@ -155,7 +155,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 89 | Thought Machine | [Senior Back End Engineer I](https://jobs.ashbyhq.com/thought-machine/9edc9cc4-d14f-48da-ba19-188b3719d716) | [Maria Jaramillo](https://uk.linkedin.com/in/maria-jaramillo-a6a6ba177/es) (Talent Acquisition). Hybrid, Lisbon. €75,000–€100,000/year posted | 2026-12-22 | Applied | Submitted the tailored CV and PDF cover letter. Sent Maria a LinkedIn invite mentioning my application for the Senior Back End Engineer I role in Lisbon and my instant payments work at LCL. Await response | — | [Tailored CV](output/pdf/thought-machine/Fanon_Jupkwo_Senior_Back_End_Engineer_Thought_Machine.pdf) · [PDF cover letter](output/pdf/thought-machine/Fanon_Jupkwo_Cover_Letter_Thought_Machine.pdf) |
 | 90 | Mindera | [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) | [Inês Moura](https://pt.linkedin.com/in/in%C3%AAsmoura) (Recruiting). Remote from Portugal. Salary undisclosed | 2026-12-22 | Applied | Submitted the tailored CV and PDF cover letter. Sent Inês a LinkedIn invite mentioning my Senior Java Backend Developer application and my experience with Java 17/21 and Spring Boot. Await response | — | [Tailored CV](output/pdf/mindera/Fanon_Jupkwo_Senior_Java_Backend_Developer_Mindera.pdf) · [PDF cover letter](output/pdf/mindera/Fanon_Jupkwo_Cover_Letter_Mindera.pdf) |
 | 91 | Mastercard | [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) | Lisbon. Work arrangement and salary undisclosed | — | Opening to verify | Confirm the posting still accepts applications and check the office schedule | — | — |
-| 92 | npv labs / Split Pay | [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) | On-site, Lisbon. €80,000–€140,000/year posted, equity negotiable | — | Stretch lead | Assess the on-site setup and Python/Django stack. The posting accepts prior experience in any backend language | — | — |
+| 92 | npv labs / Split Pay | [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) | On-site, Lisbon. €80,000–€140,000/year posted, equity negotiable | — | Closed | Posting unavailable (Job not found). Originally advertised as on-site in Lisbon | — | — |
 
 **Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
