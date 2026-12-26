@@ -202,6 +202,10 @@ Use this section when an application needs more detail than one row. Copy the bl
 
 - **Application:** Applied on 2026-12-19 with the [tailored Mapped CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf) and [cover letter](output/pdf/mapped/Fanon_Jupkwo_Cover_Letter_Mapped.pdf).
 
+### TMC Portugal
+
+- 2026-12-23: Met with Vitor Almeida from TMC Portugal.
+
 ### Company / role
 
 - **Fit:** Requirements to highlight in the tailored CV.
