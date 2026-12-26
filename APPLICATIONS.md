@@ -12,7 +12,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 
 | Metric | Count |
 | --- | ---: |
-| Tracked openings and leads | 92 |
+| Tracked openings and leads | 93 |
 | Applications submitted | 30 |
 | Ongoing processes | 23 |
 | Awaiting a response after applying | 21 |
@@ -20,7 +20,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Open offers | 0 |
 | Finished processes | 7 |
 | Closed before applying | 6 |
-| To apply | 27 |
+| To apply | 28 |
 
 ## Application plan for 2026-12-18
 
@@ -156,6 +156,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 90 | Mindera | [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) | [Inês Moura](https://pt.linkedin.com/in/in%C3%AAsmoura) (Recruiting). Remote from Portugal. Salary undisclosed | 2026-12-22 | Rejected | Submitted the tailored CV and PDF cover letter. Sent Inês a LinkedIn invite mentioning my Senior Java Backend Developer application and my experience with Java 17/21 and Spring Boot. Andreia Gonçalves emailed on 2026-12-23 that Mindera would not proceed after reviewing my CV. Mindera said it would retain my information for 12 months and may reach out about a future match. | — | [Tailored CV](output/pdf/mindera/Fanon_Jupkwo_Senior_Java_Backend_Developer_Mindera.pdf) · [PDF cover letter](output/pdf/mindera/Fanon_Jupkwo_Cover_Letter_Mindera.pdf) |
 | 91 | Mastercard | [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) | Lisbon. Work arrangement and salary undisclosed | — | Opening to verify | Confirm the posting still accepts applications and check the office schedule | — | — |
 | 92 | npv labs / Split Pay | [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) | On-site, Lisbon. €80,000–€140,000/year posted, equity negotiable | — | Closed | Posting unavailable (Job not found). Originally advertised as on-site in Lisbon | — | — |
+| 93 | Alignerr | [Software Engineer – Backend](https://www.alignerr.com/jobs/d4e72406-684b-452b-ab70-e98e2b2bafb5) | Remote, asynchronous freelance contract. Advertised $90–$120/hour. Minimum 15 hours/week. Portugal eligibility unconfirmed | — | To apply | Confirm Portugal eligibility and apply with the [tailored CV](output/pdf/alignerr/Fanon_Jupkwo_Alignerr_Backend.pdf). | — | — |
 
 **Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
