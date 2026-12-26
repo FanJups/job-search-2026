@@ -13,14 +13,14 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Metric | Count |
 | --- | ---: |
 | Tracked openings and leads | 92 |
-| Applications submitted | 29 |
-| Ongoing processes | 22 |
-| Awaiting a response after applying | 20 |
+| Applications submitted | 30 |
+| Ongoing processes | 23 |
+| Awaiting a response after applying | 21 |
 | At interview stage | 2 |
 | Open offers | 0 |
 | Finished processes | 7 |
 | Closed before applying | 5 |
-| To apply | 29 |
+| To apply | 28 |
 
 ## Application plan for 2026-12-18
 
@@ -84,7 +84,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 18 | IRIUM Portugal | [Senior Java Back End](https://iriumportugal.jazz.co/apply/Gq9Pfu7nEt/Java-Back-End) | Company application form | — | To apply | Review salary range before applying | — | — |
 | 19 | Mercedes-Benz.io | [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new) | [Marta Radanovic](https://pt.linkedin.com/in/marta-radanovic) (Talent Acquisition, Lisbon) | 2026-12-17 | Applied | LinkedIn invite sent to Marta on 2026-12-17 mentioning the Backend Engineer application and participation in the 2023 Untangle the Cloud Hackathon with Team Maybach. Await reply. | — | [Tailored CV](output/pdf/mercedes-benz-io/Fanon_Jupkwo_Backend_Engineer_Mercedes_Benz_io.pdf) |
 | 20 | Volkswagen Digital Solutions | [Integration Engineer – Enterprise Integration (AI)](https://jobs.eu.lever.co/vwgds/b144886c-9111-487f-9b52-8d164ef8201b/apply) | Company application form | — | To apply | Tailor CV for mainframe integration and applied AI | — | — |
-| 21 | Thales | [Senior Java Software Engineer (R0347029)](https://careers.thalesgroup.com/global/en/job/R0347029) | Company careers | — | To apply | Tailor CV for Java 21 and automated testing | — | — |
+| 21 | Thales | [Senior Java Software Engineer (R0347029)](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347029EXTERNALENGLOBAL/Senior-Java-Software-Engineer?utm_source=linkedin&utm_medium=phenom-feeds) | Company careers | 2026-12-26 | Applied | Posting available as confirmed on 2026-12-26. Await Thales follow-up. | — | [Tailored CV](output/pdf/thales/Fanon_Jupkwo_Thales_R0347029.pdf) |
 | 22 | Thales | [Software Developer (R0347030)](https://careers.thalesgroup.com/global/en/job/R0347030/Software-Developer) | [Tiago Vital](https://pt.linkedin.com/in/tiagovital/pt), [Jéssica Carrasqueira](https://pt.linkedin.com/in/j%C3%A9ssica-carrasqueira-818648222), Paço de Arcos | 2026-12-26 | Applied | LinkedIn invite sent to Tiago asking whether R0347030 and R0321870 are accepting applications and about other Java / Spring Boot roles at Thales Portugal. LinkedIn invite also sent to Jéssica about R0347030 and other Java / Spring Boot roles at Thales Portugal. Sent Jéssica a LinkedIn follow-up on 2026-12-26 mentioning my application for the Software Developer role (R0347030) at Thales in Paço de Arcos. Await reply. | — | [Tailored CV](output/pdf/thales/Fanon_Jupkwo_Thales_R0347030.pdf) |
 | 23 | Thales | [Software Engineer – Air Traffic Control (R0321870)](https://careers.thalesgroup.com/global/en/job/R0321870/Software-Engineer-Air-Traffic-Control) | [Tiago Vital](https://pt.linkedin.com/in/tiagovital/pt), Paço de Arcos | 2026-12-26 | Applied | LinkedIn invite sent to Tiago asking whether R0347030 and R0321870 are accepting applications and about other Java / Spring Boot roles at Thales Portugal. Sent Tiago a LinkedIn follow-up on 2026-12-26 mentioning my application for the Software Engineer – Air Traffic Control role (R0321870) at Thales in Paço de Arcos. Await reply. | — | [Tailored CV](output/pdf/thales/Fanon_Jupkwo_Thales_R0321870.pdf) |
 | 24 | Velv | [Mid/Senior Java Engineer](https://velv.pt/careers) | Company careers | — | To apply | Apply through the careers page | — | — |
