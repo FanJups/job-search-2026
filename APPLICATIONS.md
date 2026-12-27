@@ -13,9 +13,9 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Metric | Count |
 | --- | ---: |
 | Tracked openings and leads | 96 |
-| Applications submitted | 33 |
-| Ongoing processes | 26 |
-| Awaiting a response after applying | 24 |
+| Applications submitted | 34 |
+| Ongoing processes | 27 |
+| Awaiting a response after applying | 25 |
 | At interview stage | 2 |
 | Open offers | 0 |
 | Finished processes | 7 |
@@ -158,7 +158,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 92 | npv labs / Split Pay | [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) | On-site, Lisbon. €80,000–€140,000/year posted, equity negotiable | — | Closed | Posting unavailable (Job not found). Originally advertised as on-site in Lisbon | — | — |
 | 93 | Alignerr | [Software Engineer – Backend](https://www.alignerr.com/jobs/d4e72406-684b-452b-ab70-e98e2b2bafb5) | Remote, asynchronous freelance contract. Advertised $90–$120/hour. Minimum 15 hours/week. Portugal eligibility unconfirmed | — | To apply | Zara interview planned for Monday, 28 December 2026 at 8:00 a.m. Lisbon time. [Interview prep](output/pdf/alignerr/ZARA_INTERVIEW_PREP.md) · [Tailored CV](output/pdf/alignerr/Fanon_Jupkwo_Alignerr_Backend.pdf). | — | — |
 | 94 | EnBW | [Java Developer (25755)](https://careers.enbw.com/global/en/job/25755/Java-Developer-f-m-d) | EnBW Careers | — | Submission pending | Attempted submission on 2026-12-27 with the [tailored CV](output/pdf/enbw/Fanon_Jupkwo_EnBW_Java_Developer_25755.pdf). EnBW reported a technical error and will retry automatically. If no confirmation arrives within 24 hours, contact [EnBW Recruiting](mailto:recruiting@talent.enbw.com). [Application Q&A](output/pdf/enbw/APPLICATION_QUESTIONS_25755.md) | — | — |
-| 95 | Siemens | [Senior AI Engineer (528771)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528771) | Amadora (hybrid). No published salary range found | — | Stretch lead | Verify the application form. Highlight HR AI RAG and deployment experience if applying. | — | — |
+| 95 | Siemens | [Senior AI Engineer (528771)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528771) | Amadora (hybrid). No published salary range found | 2026-12-27 | Applied | Await Siemens follow-up. | — | [Tailored CV](output/pdf/siemens/Fanon_Jupkwo_Siemens_Senior_AI_Engineer_528771.pdf) · [PDF cover letter](output/pdf/siemens/Fanon_Jupkwo_Cover_Letter_Siemens_528771.pdf) |
 | 96 | Siemens | [Software Engineer (531415)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531415) | Early-career role. A secondary listing shows Pune, India. Portugal eligibility unconfirmed | — | Opening to verify | Low priority. Verify location and Portugal eligibility before applying. | — | — |
 
 **Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed

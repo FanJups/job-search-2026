@@ -1,6 +1,6 @@
 # Tailoring the default CV summary
 
-Use the current default CV as the starting point for each tailored CV. Replace only the role-specific text marked below. Keep the opening, the open-source paragraph, the technical-writing paragraph, and their links. Use examples from Fanon's actual experience that match the role. Save a separate tailored PDF and keep the default PDF as the source for future applications.
+Use the current default CV as the starting point for each tailored CV. You may adapt the CV headline beneath the name to match the target role, using titles and skills supported by the experience in the CV. In the summary, replace only the role-specific text marked below. Keep the opening, the open-source paragraph, the technical-writing paragraph, and their links. Use examples from Fanon's actual experience that match the role. Save a separate tailored PDF and keep the default PDF as the source for future applications.
 
 ## Summary template
 
