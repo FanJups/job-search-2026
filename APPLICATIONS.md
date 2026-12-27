@@ -20,7 +20,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Open offers | 0 |
 | Finished processes | 7 |
 | Closed before applying | 6 |
-| To apply | 29 |
+| To apply | 28 |
 
 ## Application plan for 2026-12-18
 
@@ -157,7 +157,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 91 | Mastercard | [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) | Lisbon. Work arrangement and salary undisclosed | — | Opening to verify | Confirm the posting still accepts applications and check the office schedule | — | — |
 | 92 | npv labs / Split Pay | [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) | On-site, Lisbon. €80,000–€140,000/year posted, equity negotiable | — | Closed | Posting unavailable (Job not found). Originally advertised as on-site in Lisbon | — | — |
 | 93 | Alignerr | [Software Engineer – Backend](https://www.alignerr.com/jobs/d4e72406-684b-452b-ab70-e98e2b2bafb5) | Remote, asynchronous freelance contract. Advertised $90–$120/hour. Minimum 15 hours/week. Portugal eligibility unconfirmed | — | To apply | Zara interview planned for Monday, 28 December 2026 at 8:00 a.m. Lisbon time. [Interview prep](output/pdf/alignerr/ZARA_INTERVIEW_PREP.md) · [Tailored CV](output/pdf/alignerr/Fanon_Jupkwo_Alignerr_Backend.pdf). | — | — |
-| 94 | EnBW | [Java Developer (25755)](https://careers.enbw.com/global/en/job/25755/Java-Developer-f-m-d) | EnBW Careers | — | To apply | Review the posting and tailor the CV before applying. | — | — |
+| 94 | EnBW | [Java Developer (25755)](https://careers.enbw.com/global/en/job/25755/Java-Developer-f-m-d) | EnBW Careers | — | Submission pending | Attempted submission on 2026-12-27 with the [tailored CV](output/pdf/enbw/Fanon_Jupkwo_EnBW_Java_Developer_25755.pdf). EnBW reported a technical error and will retry automatically. If no confirmation arrives within 24 hours, contact [EnBW Recruiting](mailto:recruiting@talent.enbw.com). [Application Q&A](output/pdf/enbw/APPLICATION_QUESTIONS_25755.md) | — | — |
 
 **Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
