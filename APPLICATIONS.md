@@ -13,14 +13,14 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Metric | Count |
 | --- | ---: |
 | Tracked openings and leads | 98 |
-| Applications submitted | 34 |
-| Ongoing processes | 27 |
-| Awaiting a response after applying | 25 |
+| Applications submitted | 35 |
+| Ongoing processes | 28 |
+| Awaiting a response after applying | 26 |
 | At interview stage | 2 |
 | Open offers | 0 |
 | Finished processes | 7 |
 | Closed before applying | 7 |
-| To apply | 27 |
+| To apply | 26 |
 
 ## Application plan for 2026-12-18
 
@@ -34,7 +34,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 8. **Mercedes-Benz.io** — [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new) · [Tailored CV](output/pdf/mercedes-benz-io/Fanon_Jupkwo_Backend_Engineer_Mercedes_Benz_io.pdf) · Applied 2026-12-17
 9. **Swiss Post** — [Lead Java Developer](https://swisspost.jobs.personio.com/job/2845157?language=en) · [Tailored CV](output/pdf/swiss-post/Fanon_Jupkwo_Lead_Java_Developer_Swiss_Post.pdf) · Closed 2026-12-19
 10. **Sky Portugal** — [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171?shared_id=ZDAxODBmZjEtZTZjNC00YjRmLTliMGUtNmYzYTc4Njc0N2Rm) · Referral from Andre Martins · [Tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf) · Applied 2026-12-26
-11. **Volkswagen Group Services** — [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) · [Tailored CV](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Backend_Developer_Volkswagen_Group_Services_25128.pdf)
+11. **Volkswagen Group Services** — [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) · [Tailored CV](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Backend_Developer_Volkswagen_Group_Services_25128.pdf) · [PDF cover letter](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Cover_Letter_Volkswagen_25128.pdf) · Applied 2026-12-27
 12. **Imaginary Cloud** — [Senior Java Spring Developer](https://teamtailor.imaginarycloud.com/jobs/8631905-senior-java-spring-developer) · [Tailored CV](output/pdf/imaginary-cloud/Fanon_Jupkwo_Senior_Java_Spring_Developer_Imaginary_Cloud.pdf) · [Cover letter](output/pdf/imaginary-cloud/COVER_LETTER_8631905.md) · Applied 2026-12-20
 13. **BindWorks** — [Senior Java Developer](https://bindworks.pt/career/senior-java-developer/) · [Tailored CV](output/pdf/bindworks/Fanon_Jupkwo_Senior_Java_Developer_BindWorks.pdf) · Applied 2026-12-20
 14. **ClearOps** — [Full Stack Engineer](https://clearops.jobs.personio.com/job/2890612?language=en#apply) · [Tailored CV](output/pdf/clearops/Fanon_Jupkwo_Full_Stack_Engineer_ClearOps.pdf) · [PDF cover letter](output/pdf/clearops/Fanon_Jupkwo_Cover_Letter_ClearOps_2890612.pdf) · Applied 2026-12-20
@@ -100,7 +100,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 34 | Swisscom | [AI Platform Engineer](https://lisbon.swisscom.com/o/ai-platform-engineer) | Lisbon careers | — | To apply | Tailor CV around HR AI deployment and monitoring | — | — |
 | 35 | Sky Portugal | [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171?shared_id=ZDAxODBmZjEtZTZjNC00YjRmLTliMGUtNmYzYTc4Njc0N2Rm) | [António Fernandes](https://pt.linkedin.com/in/antoniofernandeshr) (Talent Acquisition), Andre Martins (referral), Sky Workday | 2026-12-26 | Applied | Sent António a LinkedIn invite on 2026-12-26 mentioning my application for Sky’s Backend Developer role (R0061171) in Lisbon through Andre Martins’s referral. Await reply. | — | [Tailored CV](output/pdf/sky-portugal/Fanon_Jupkwo_Backend_Developer_Sky_Portugal_R0061171.pdf) |
 | 36 | Natixis in Portugal | [Java, Angular & GCP Tech Lead – IT Payments](https://jobs.smartrecruiters.com/NatixisInPortugal/744000163171478) | Company careers | — | Stretch lead | Review the 9+ years of development and Angular experience, technical leadership, and hands-on GCP requirements | — | — |
-| 37 | Volkswagen Group Services | [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) | Company careers | — | To apply | Apply with the [tailored CV](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Backend_Developer_Volkswagen_Group_Services_25128.pdf) | — | — |
+| 37 | Volkswagen Group Services | [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) | Company careers | 2026-12-27 | Applied | Await Volkswagen Group Services follow-up. | — | [Tailored CV](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Backend_Developer_Volkswagen_Group_Services_25128.pdf) · [PDF cover letter](output/pdf/volkswagen-group-services/Fanon_Jupkwo_Cover_Letter_Volkswagen_25128.pdf) |
 | 38 | Taleo Consulting | [IT Developer / Full Stack Consultant](https://jobs.workinluxembourg.com/offers/a5390b56-2177-424d-9ce7-e7728584f72f) | Luxembourg local role | — | To apply | Consider the Luxembourg role or contact Taleo Lisbon about a Portugal-based assignment | — | — |
 | 39 | Taleo Consulting | [Lisbon office outreach](https://www.taleo-consulting.com/) | [Inês Frade Varela](https://pt.linkedin.com/in/in%C3%AAs-frade-varela-69b454119) (Portugal-based outreach) | — | LinkedIn invite sent | Await reply about Java / Spring Boot assignments from Lisbon | — | — |
 | 40 | Sword Group | [Java Developer (Back-end / Full-stack)](https://swordtechnologies.recruitee.com/l/es/o/java-developer-back-end-full-stack?lang=fr) | Luxembourg team posting | — | To apply | Confirm the assignment location before applying | — | — |
