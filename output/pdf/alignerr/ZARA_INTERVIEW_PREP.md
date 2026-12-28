@@ -2,7 +2,7 @@
 
 [Software Engineer – Backend posting](https://www.alignerr.com/jobs/d4e72406-684b-452b-ab70-e98e2b2bafb5) · [Tailored CV](Fanon_Jupkwo_Alignerr_Backend.pdf)
 
-**Interview:** Monday, 28 December 2026 at 8:00 a.m. Lisbon time.
+**Interview:** Thursday, 31 December 2026 at 7:00 a.m. Lisbon time.
 
 Focus on Java backend engineering and how you verify AI-generated code. Explain what you noticed, what you changed, and how you verified it.
 
