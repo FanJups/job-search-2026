@@ -216,6 +216,10 @@ Use this section when an application needs more detail than one row. Copy the bl
 
 - 2026-12-23: Met with Vitor Almeida from TMC Portugal.
 
+### Meritis / Natixis opportunities
+
+- 2026-12-28 at 10:00 a.m.: Spoke with Maria Mendes from Meritis about opportunities at Natixis.
+
 ### Company / role
 
 - **Fit:** Requirements to highlight in the tailored CV.
