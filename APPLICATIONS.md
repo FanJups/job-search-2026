@@ -12,15 +12,15 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 
 | Metric | Count |
 | --- | ---: |
-| Tracked openings and leads | 98 |
+| Tracked openings and leads | 140 |
 | Applications submitted | 36 |
 | Ongoing processes | 27 |
 | Awaiting a response after applying | 26 |
 | At interview stage | 1 |
 | Open offers | 0 |
 | Finished processes | 9 |
-| Closed before applying | 7 |
-| To apply | 25 |
+| Closed before applying | 8 |
+| To apply | 40 |
 
 ## Application plan for 2026-12-18
 
@@ -57,6 +57,14 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 31. **Mindera** — [Senior Java Backend Developer](https://apply.workable.com/minderacraft/j/F87A37BA41/apply) · [Tailored CV](output/pdf/mindera/Fanon_Jupkwo_Senior_Java_Backend_Developer_Mindera.pdf) · [PDF cover letter](output/pdf/mindera/Fanon_Jupkwo_Cover_Letter_Mindera.pdf) · Applied 2026-12-22 · Rejected 2026-12-23
 32. **Mastercard** — [Senior Software Engineer (R-291288)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Lead-Software-Engineer_R-291288) · Opening to verify
 33. **npv labs / Split Pay** — [Backend Engineer](https://jobs.ashbyhq.com/npv/de8456af-1f2c-42e8-a697-346dbfc1201e) · Closed. Posting unavailable. Originally on-site in Lisbon.
+
+## Java roles ranked by fit
+
+1. **Elastic — Search Inference.** Java, REST APIs, plugins, and open-source contributions align with JUnit Pioneer and HR AI’s CV chat. Verify the posting with Elastic.
+2. **DSV — Senior Backend Engineer.** Closest match for Java 21, Spring Boot, REST APIs, and microservices in Lisbon. Verify the application form.
+3. **INFORM — Software Developer.** Java/Kotlin, Spring Boot, SQL, and automated testing align with js-generator and HR AI. Confirm the Lisbon work arrangement.
+4. **INFINNI — Senior Backend Java Engineer.** Strong Java fit through LCL microservices and open-source library work. Confirm remote eligibility from Portugal.
+5. **Elastic — Search Engineering.** Java libraries and the HR AI performance benchmark are relevant. Search internals are the main stretch.
 
 ## Applications
 
@@ -162,6 +170,50 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 96 | Siemens | [Software Engineer (531415)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531415) | Hybrid, permanent, early-career role (2–4 years). Location field says any Siemens location worldwide. The description also names Pune, India. | — | Skipped | Decided not to apply. | — | — |
 | 97 | Mootiva | [Java Backend Developer – Spring Boot & Microservices (16881958)](https://mootiva.catsone.com/careers/113611/jobs/16881958-Java-Developer) | Remote from Portugal. | — | To apply | Tailor the CV around Java, Spring Boot, and microservices. | — | — |
 | 98 | Nokia | [Java SW Developer (42940)](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42940) | Lisbon (hybrid). Full-time, regular. Applied R&D. | — | To apply | Tailor the CV around CONNECT Data Flow R&D, Bouygues Telecom, Java testing, and production releases. | — | — |
+
+| 99 | Elastic | [Senior Java Software Engineer – Search Inference](https://www.euroremotetalent.com/remote-jobs/remote-senior-java-software-engineer-search-inference-platform-elastic) | Third-party listing includes Portugal. Portugal salary unverified | — | Opening to verify | Find the current employer application and highlight JUnit Pioneer and HR AI RAG | — | — |
+| 100 | DSV | [Senior Backend Engineer – Java / Spring Boot / Kafka (106069)](https://www.dsv.com/en/careers/job-search/joboffer/v2/senior-backend-engineer-java-spring-boot-lisbon-106069-en_GB) | Lisbon. Office schedule and salary unconfirmed | — | Opening to verify | Confirm the application form opens. Highlight Java 21, Spring Boot, REST APIs, and LCL microservices | — | — |
+| 101 | INFORM | [Software Developer – Java/Kotlin](https://www.inform-software.com/en/lp/career-portugal) | Andreia Soares. [Apply by email](mailto:career.pt@inform-software.com). Work arrangement from Lisbon and salary unconfirmed | — | To apply | Confirm work arrangement and salary. Lead with js-generator and HR AI | — | — |
+| 102 | INFINNI | [Senior Backend Java Engineer](https://job-boards.greenhouse.io/infinniinnovationssa/jobs/5016227101) | Remote. Portugal eligibility and salary unconfirmed | — | To apply | Confirm Portugal eligibility and lead with LCL microservices and Java library contributions | — | — |
+| 103 | Elastic | [Senior Software Engineer – Search Engineering (8476465)](https://jobs.elastic.co/jobs/engineering/norway-greece-romania-portugal-poland-ireland-spain-switzerland-united-kingdom/senior-software-engineer-search-engineering-elasticsearch/8476465?gh_jid=8476465) | Remote from Portugal. Salary unconfirmed | — | Stretch lead | Assess the search internals requirements. Highlight JUnit Pioneer, Google’s Mug, and the HR AI query benchmark | — | — |
+
+| 104 | HumanIT | [Senior Java Developer – Java 17/21, Spring & Azure](https://www.careers-page.com/humanit/job/63XW8R4R) | Remote from Portugal. €2,450–€3,250 net/month advertised | — | To apply | Confirm gross annual compensation | — | — |
+| 105 | Hexa Group | [Senior Java Backend Developer](https://www.hexa-group.pt/jobs/java-backend-developer-senior/) | Lisbon. Hybrid and pay unconfirmed | — | To apply | Highlight LCL payments and Spring Boot | — | — |
+| 106 | Mollie | [Senior Application Engineer](https://jobs.mollie.com/vacancies/32a7c7bb-00c6-4a15-b114-65ad1025fbc7) | Lisbon. Java or PHP experience preferred | — | To apply | Lead with payments and end-to-end delivery | — | — |
+| 107 | HumanIT | [Senior or Staff Java/Kotlin Developer](https://www.careers-page.com/humanit/job/W3X536Y9) | Remote from Portugal. €60k–€90k/year reported by a third party | — | Opening to verify | Confirm vacancy, pay, and senior-level scope | — | — |
+| 108 | Bosch | [Full-Stack Developer](https://jobs.smartrecruiters.com/boschgroup/744000162264334) | Lisbon hybrid. Angular 19+ and Java/Kotlin with Spring Boot | — | To apply | Confirm seniority and compensation | — | — |
+| 109 | Capgemini | [Senior Java Developer](https://careers.capgemini.com/job/Lisboa-Programador-Java-Senior/1427341533/) | Lisbon-based, advertised as remote | — | To apply | Highlight prior Capgemini Engineering work and 7+ years of hands-on Java | — | — |
+| 110 | Devoteam | [Telecom Sector Java Backend Developer](https://jobs.smartrecruiters.com/Devoteam/744000133987339) | Confirm Lisbon and hybrid arrangement | — | Opening to verify | Lead with Bouygues Telecom | — | — |
+| 111 | Devoteam | [Software House Senior Java Developer](https://jobs.smartrecruiters.com/devoteam/744000131900217) | Lisbon hybrid reported | — | To apply | Highlight Java, automated testing, and Kubernetes | — | — |
+| 112 | HumanIT | [Java Backend Engineer – Logistics](https://careers-page.com/humanit/job/7X5638RX) | Lisbon hybrid, mostly remote. €2,000–€2,650 net/month advertised | — | To apply | Confirm annual gross package | — | — |
+| 113 | ecosio | [Senior Java Test Automation Engineer](https://job-boards.greenhouse.io/ecosio/jobs/5028619101) | Remote from Portugal | — | Stretch lead | Testing-focused role. Highlight JUnit Pioneer, Testcontainers, Playwright, and Cucumber | — | — |
+| 114 | SNI | [Senior Java Developer](https://pt.linkedin.com/jobs/view/senior-java-developer-hybrid-in-lisbon-at-sni-4488165789) | Lisbon hybrid. Six-month contract with possible extension | — | To apply | Confirm contract rate. Lead with Java 21 and Spring Boot | — | — |
+| 115 | Reach IT | [Senior Java Software Engineer](https://pt.linkedin.com/jobs/view/senior-java-software-engineer-at-reach-it-4484438419) | Lisbon. Office schedule and pay unconfirmed | — | To apply | Lead with LCL banking and payments | — | — |
+| 116 | EnBW | [Senior AI Software Engineer (26439)](https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26439EXTERNALDEDE/Senior-AI-Software-Engineer-with-Java-Spring-Boot-and-Microsoft-Azure-f-m-d) | Lisbon. Java, Spring Boot, and Azure | — | To apply | Highlight HR AI RAG and confirm Azure expectations | — | — |
+| 117 | ELEVUS | [Senior Java Developer](https://elevus.careers-page.com/jobs/b110a37c-e50f-485c-8b26-af3d7a67ad38) | Remote from Portugal | — | To apply | Highlight Java backend development | — | — |
+| 118 | INTEGER | [Senior Java Developer](https://integer.pt/en/opportunity/senior-java-developer-61) | Lisbon hybrid | — | To apply | Highlight Spring Boot, REST APIs, microservices, and automated testing | — | — |
+| 119 | EnBW | [Senior Backend Engineer – Java / Spring Boot & Azure (26129)](https://careers.enbw.com/global/en/job/26129/senior-backend-engineer-java-spring-boot-azure-f-m-d) | Lisbon hybrid advertised | — | Opening to verify | Confirm application availability and Azure requirements | — | — |
+| 120 | Olisipo | [Senior Backend Software Engineer](https://emprego.sapo.pt/offers/senior-backend-software-engineer?id=435f1703-e39c-4da9-9c9c-418474882baa) | Lisbon. Office requirements unconfirmed | — | To apply | Highlight CONNECT Data Flow and LCL | — | — |
+| 121 | Komodo Consulting | [Senior Java Backend Developer](https://komodo-consulting.careers-page.com/jobs/61b8647a-0464-4fb4-a720-06867ab16a4e) | Lisbon. Work arrangement unconfirmed | — | Opening to verify | Confirm vacancy, client project, and pay | — | — |
+| 122 | Decskill | [Senior Java Backend Developer](https://pt.linkedin.com/jobs/view/senior-java-backend-developer-at-decskill-4491916119) | Lisbon. Work arrangement unconfirmed | — | Opening to verify | Confirm vacancy and project stack | — | — |
+| 123 | Grupo Data | [Senior Java Backend Engineer](https://grupo-data.careers-page.com/jobs/735aaf71-518b-48cb-aae2-fc8481d65a5e) | Remote from Portugal | — | Stretch lead | Posting specifies 8+ years of professional Java experience | — | — |
+| 124 | Pleo | [Backend Engineer – Decision Intelligence](https://www.pleo.io/en/careers?gh_jid=7598939003) | Lisbon hybrid or remote from Portugal reported | — | Opening to verify | Confirm vacancy and level. Highlight LCL and applied AI | — | — |
+| 125 | Mastercard | [Senior Java Backend Engineer (R-290158)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Senior-Java-Backend-Engineer_R-290158) | Lisbon | — | Closed | Applicant confirmed the posting is unavailable | — | — |
+| 126 | Attio | [Senior Product Engineer – Backend](https://attio.com/careers/senior-product-engineer-backend-europe-remote) | Remote from Portugal. €95k–€125k plus equity advertised | — | Stretch lead | TypeScript backend. Lead with HR AI product ownership | — | — |
+| 127 | ClickHouse / Langfuse | [Senior Backend Engineer](https://jobs.ashbyhq.com/clickhouse/31500bec-b690-4795-b4d6-0dce06a4c180/) | Portugal listed. €90k–€160k/year reported by a third party | — | Stretch lead | TypeScript and analytical databases. Highlight PostgreSQL benchmark | — | — |
+| 128 | lastminute.com | [Software Engineer – ETLs & Microservices](https://corporate.lastminute.com/careers/job/?id=744000122471287) | Remote from Portugal. Professional level | — | Stretch lead | Java or Kotlin and SQL. Check ETL experience expectations and level | — | — |
+| 129 | QuintoAndar | [Staff Software Engineer – Backend](https://job-boards.greenhouse.io/quintoandar/jobs/4472488009) | Remote from Portugal | — | Stretch lead | Java and Kotlin are in the stack. Assess staff-level scope | — | — |
+| 130 | SingleStore | [Senior / Principal Software Engineer](https://job-boards.greenhouse.io/singlestore/jobs/7867759) | Lisbon. Office schedule unconfirmed | — | Stretch lead | Database platform role. Highlight query optimization and deployment | — | — |
+| 131 | Xsolla | [Tech Lead – Backend Gaming Services Integrations](https://jobs.lever.co/xsolla/e742967e-3808-4a3f-8d91-4d357f3f17ff) | Lisbon listed. €90k–€100k/year reported by a listing tracker | — | Opening to verify | Confirm vacancy and work arrangement. Assess gaming and technical leadership requirements | — | — |
+| 132 | Eclipse Foundation | [Open Source Software Release Engineer](https://eclipsefoundation.applytojob.com/apply/gdWcbFq2mr/Open-Source-Software-Release-Engineer) | Remote from Portugal | — | Stretch lead | Release engineering. Highlight Pi4J Maven migration, JUnit Pioneer, and HR AI CI/CD | — | — |
+| 133 | ClickHouse / Langfuse | [Senior Software Engineer – SDK](https://jobs.ashbyhq.com/clickhouse/870b82b7-6550-45b4-90a3-4019226b0470) | Portugal eligible. Office expectations and pay unconfirmed | — | Stretch lead | Multi-language SDK work. Lead with JUnit Pioneer and Google’s Mug | — | — |
+| 134 | ClickHouse | [Release Engineer – Data Plane Internal Tooling and Productivity](https://jobs.ashbyhq.com/clickhouse/a68db3e5-0ec3-472a-8597-8586f40d43a5) | Remote from Portugal | — | Stretch lead | Highlight Maven migration, HR AI deployment pipeline, and LCL releases | — | — |
+| 135 | LocalStack | [Senior Product Engineer – GCP](https://jobs.ashbyhq.com/localstack/51214338-b19f-420c-b6bf-bb58142ccc9a/) | Remote from Portugal. €60k–€90k plus bonus and equity advertised | — | Stretch lead | Cloud developer tooling. Requires substantial GCP experience | — | — |
+| 136 | Canonical | [Senior Software Engineer – Backend, Launchpad](https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8371156) | Lisbon listed. Remote EMEA | — | Skipped | Python backend. Excluded from the Java shortlist | — | — |
+| 137 | Supabase | [Software Engineer – AI Tooling](https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d/) | Global remote | — | Stretch lead | Highlight HR AI RAG, pgvector, and CI/CD. Confirm language expectations | — | — |
+| 138 | Supabase | [Data API Engineer](https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0) | Global remote | — | Stretch lead | Highlight the js-generator REST API and PostgreSQL benchmark | — | — |
+| 139 | n8n | [Senior Product Engineer](https://jobs.ashbyhq.com/n8n/896c58a8-0388-4037-b265-82b15633a568/) | Remote from Portugal. TypeScript, Node.js, and Vue | — | Stretch lead | Lead with HR AI workflows and js-generator if pursuing a stack change | — | — |
+| 140 | Filigran | [Senior Software Engineer – OpenCRQ](https://jobs.ashbyhq.com/filigran/159ba818-345b-4cc0-8c5f-a843de06a1fd) | Portugal listed. Vacancy and pay unconfirmed | — | Opening to verify | Open-source cybersecurity product. Confirm vacancy and stack | — | — |
 
 **Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
