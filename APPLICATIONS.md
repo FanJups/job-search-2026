@@ -220,6 +220,11 @@ Add one row per opening. Put the job posting link on the role title and link the
 ## Job search sites
 
 - [Enhancv](https://app.enhancv.com/) — check for job openings.
+- [JobAssist](https://jobassist.com/)
+
+## Salary research tools
+
+- [Remote Crew Salary Calculator](https://www.remotecrew.io/salary-calculator) — benchmark salary expectations for remote roles.
 
 ## Interview prep tools
 
