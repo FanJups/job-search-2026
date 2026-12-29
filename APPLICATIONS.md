@@ -12,7 +12,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 
 | Metric | Count |
 | --- | ---: |
-| Tracked openings and leads | 140 |
+| Tracked openings and leads | 142 |
 | Applications submitted | 36 |
 | Ongoing processes | 27 |
 | Awaiting a response after applying | 26 |
@@ -214,6 +214,8 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 138 | Supabase | [Data API Engineer](https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0) | Global remote | — | Stretch lead | Highlight the js-generator REST API and PostgreSQL benchmark | — | — |
 | 139 | n8n | [Senior Product Engineer](https://jobs.ashbyhq.com/n8n/896c58a8-0388-4037-b265-82b15633a568/) | Remote from Portugal. TypeScript, Node.js, and Vue | — | Stretch lead | Lead with HR AI workflows and js-generator if pursuing a stack change | — | — |
 | 140 | Filigran | [Senior Software Engineer – OpenCRQ](https://jobs.ashbyhq.com/filigran/159ba818-345b-4cc0-8c5f-a843de06a1fd) | Portugal listed. Vacancy and pay unconfirmed | — | Opening to verify | Open-source cybersecurity product. Confirm vacancy and stack | — | — |
+| 141 | BrainSource | [Java Software Developer (JOB-WP-1815)](https://brainsource.network/jobs/java-software-developer-hybrid-lisbon-portugal/) | Lisbon hybrid, two office days per week. Recruiter advertises up to €65,000 gross/year, paid over 14 months | — | Opening to verify | Confirm the iGaming vacancy is still accepting applications and check the salary band | — | — |
+| 142 | Elastic | [Principal Java Engineer – Distributed Systems, Serverless (8378139)](https://jobs.elastic.co/jobs/engineering/portugal/principal-java-engineer-distributed-systems-serverless-elasticsearch/8378139?gh_jid=8378139) | Remote from Portugal. [Reported pay](https://stillposted.com/salaries/software-engineering/portugal) of €67,000–€106,000/year | — | Stretch lead | Assess principal-level scope and distributed systems requirements | — | — |
 
 **Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
