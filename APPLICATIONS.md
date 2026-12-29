@@ -13,14 +13,14 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Metric | Count |
 | --- | ---: |
 | Tracked openings and leads | 142 |
-| Applications submitted | 36 |
-| Ongoing processes | 27 |
-| Awaiting a response after applying | 26 |
+| Applications submitted | 37 |
+| Ongoing processes | 28 |
+| Awaiting a response after applying | 27 |
 | At interview stage | 1 |
 | Open offers | 0 |
 | Finished processes | 9 |
 | Closed before applying | 8 |
-| To apply | 40 |
+| To apply | 39 |
 
 ## Application plan for 2026-12-18
 
@@ -122,7 +122,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 48 | Critical FlyTech | [AI Software Engineer](https://simplify.jobs/p/f1beff7d-4bb3-4dd4-81dd-1e5939a12199/AI-Software-Engineer) | [Mariana Barros](https://www.linkedin.com/in/mariana-barros-a47175116/) (recruiting). Airbus and Critical Software joint venture. Hybrid. Confirm Lisbon eligibility | — | Stretch lead | Check the role on the [company site](https://criticalflytech.com/). Applied AI experience is relevant and the posting emphasizes C, C++, Rust, or similar. LinkedIn invite sent to Mariana on 2026-12-19 asking about future Java / Spring Boot roles at Critical FlyTech in Lisbon. Mariana accepted the invite and already received my question about Java / Spring Boot roles. Wait a few business days before following up | — | — |
 | 49 | Critical Software | [Proactive Applications](https://careers.criticalsoftware.com/p/7ac410e082ea01-proactive-applications) | [Patrícia Martins](https://pt.linkedin.com/in/patriciasmartins) (Talent Acquisition) | — | LinkedIn invite sent | Asked about current or upcoming senior Java / Spring Boot roles at Critical Software in Lisbon. Await reply. Proactive application still planned | — | — |
 | 50 | Stadler Digital Labs | [Senior Java outreach](https://stadlerdigitallabs.com/) | [Maria Sousa](https://pt.linkedin.com/in/mariamcsousa/pt) (Recruitment and Engagement Lead). Stadler and Critical Software joint venture with a Lisbon hub | — | LinkedIn invite sent | Asked about senior Java roles in Lisbon and whether the [advertised Mid Java Developer role](https://www.linkedin.com/posts/stadlerdigitallabs_stadlerdigitallabs-railway-train-activity-7473419523061256194-tAEX) is still open. Await reply | — | — |
-| 51 | Vodafone | [Senior Backend Developer](https://opportunities.vodafone.com/job/Lisboa-Senior-Backend-Developer/1425377833/) | [Sara Nunes](https://pt.linkedin.com/in/saraficher) (Talent Advisor). Lisbon (hybrid). Permanent, full-time. Digital Experience Layer team | — | To apply | Apply with the [tailored Vodafone CV](output/pdf/vodafone/Fanon_Jupkwo_Senior_Backend_Developer_Vodafone.pdf). LinkedIn invite sent to Sara on 2026-12-19 mentioning Bouygues Telecom experience and interest in Vodafone's Senior Backend Developer role in Lisbon | — | — |
+| 51 | Vodafone | [Senior Backend Developer (1425377833)](https://opportunities.vodafone.com/job/Lisboa-Senior-Backend-Developer/1425377833/) | [Sara Nunes](https://pt.linkedin.com/in/saraficher) (Talent Advisor). Lisbon (hybrid). Permanent, full-time. Digital Experience Layer team | 2026-12-29 | Applied | Submitted the tailored CV and updated PDF cover letter. LinkedIn invite sent to Sara on 2026-12-19 mentioning Bouygues Telecom experience and interest in the role. Await response. | — | [Tailored CV](output/pdf/vodafone/Fanon_Jupkwo_Senior_Backend_Developer_Vodafone.pdf) · [PDF cover letter](output/pdf/vodafone/Fanon_Jupkwo_Cover_Letter_Vodafone_1425377833.pdf) |
 | 52 | Altice Labs | [Senior Java / Spring Boot outreach](https://www.alticelabs.com/careers/) | [Vera Moita](https://pt.linkedin.com/in/vera-moita-4901a629) (MEO Talent Acquisition, Lisbon) | 2026-12-19 | Applied | Invited Vera on 2026-12-19, mentioned Bouygues Telecom experience, and asked who to contact about current or upcoming senior Java / Spring Boot roles at Altice Labs in Lisbon. Vera accepted the LinkedIn invite on 2026-12-19. Submitted a [spontaneous application](https://www.alticelabs.com/careers#main) for senior Java / Spring Boot roles in Lisbon. Sent Vera a LinkedIn follow-up on 2026-12-19 mentioning that spontaneous application. Await reply | — | [Tailored Altice Labs CV](output/pdf/altice-labs/Fanon_Jupkwo_Senior_Java_Software_Engineer_Altice_Labs.pdf) |
 | 53 | MEO | [Artificial Intelligence Engineer](https://pt.linkedin.com/jobs/view/artificial-intelligence-engineer-at-meo-4487003840) | Lisbon. Stretch lead for applied AI | — | Opening to verify | Confirm the posting still accepts applications | — | — |
 | 54 | Camunda | [Senior Software Engineer, Backend – Data Streaming](https://camunda.com/careers/all-jobs/?ashby_jid=ffd8bcc4-f714-48cc-91a0-ad14e57bde98#jobs) · [Apply](https://jobs.ashbyhq.com/camunda/ffd8bcc4-f714-48cc-91a0-ad14e57bde98) | [Angela Giulia Memoli](https://it.linkedin.com/in/amemoli) (Senior Talent Acquisition Partner). Remote (EMEA, including Portugal) | — | Rejected | Application submitted. Camunda can hire in Portugal. Sent Angela a LinkedIn invite mentioning my application for the Senior Software Engineer, Backend – Data Streaming role. Camunda emailed on 2026-12-23 that I was not shortlisted. No individual feedback was provided. [Tailored CV](output/pdf/camunda/Fanon_Jupkwo_Senior_Backend_Engineer_Data_Streaming_Camunda.pdf) | — | — |
