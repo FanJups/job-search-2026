@@ -279,7 +279,7 @@ Use this section when an application needs more detail than one row. Copy the bl
 
 ### PrimeIT
 
-- 2026-12-29 at 15:00: Met with Nicole Silvestre from PrimeIT.
+- 2026-12-29 at 15:00: Met with Nicole Silvestre from PrimeIT. She will follow up with opportunities.
 
 ### Company / role
 
