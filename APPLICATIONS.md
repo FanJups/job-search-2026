@@ -22,6 +22,41 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Closed before applying | 8 |
 | To apply | 39 |
 
+## Applications awaiting a response after applying
+
+Entries marked **Applied** in the Applications table, ordered by application date (oldest first).
+
+| Applied | # | Company | Role |
+| --- | ---: | --- | --- |
+| 2026-12-11 | 1 | Qim info | [Développeur Java / Angular](https://www.qiminfo.ch/poste/developpeur-java-angular-2/) |
+| 2026-12-16 | 8 | EnBW | [Senior Java Developer (25756)](https://careers.enbw.com/global/en/job/25756) |
+| 2026-12-17 | 19 | Mercedes-Benz.io | [Backend Engineer](https://mbio.recruitee.com/o/backend-engineer-fmx/c/new) |
+| 2026-12-18 | 31 | Securecell | [Senior Java Software Engineer](https://www.securecell.ch/job-opening-senior-java-software-engineer-lisbon-portugal) |
+| 2026-12-19 | 9 | Richemont | [Senior Software Engineer (JR136795)](https://careers.richemont.com/en/jobs/jr136795/senior-software-engineer/) |
+| 2026-12-19 | 10 | Mapped | [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) |
+| 2026-12-19 | 29 | Consort Group | [Java Full Stack Developer](https://careers.consort-group.com/jobs/8819534-developer) |
+| 2026-12-19 | 52 | Altice Labs | [Senior Java / Spring Boot outreach](https://www.alticelabs.com/careers/) |
+| 2026-12-19 | 76 | Consort Group | [Java Full Stack Developer (8819208)](https://careers.consort-group.com/jobs/8819208-java-full-stack-developer) |
+| 2026-12-20 | 71 | Imaginary Cloud | [Senior Java Spring Developer](https://teamtailor.imaginarycloud.com/jobs/8631905-senior-java-spring-developer) |
+| 2026-12-20 | 73 | BindWorks | [Senior Java Developer](https://bindworks.pt/career/senior-java-developer/) |
+| 2026-12-20 | 74 | ClearOps | [Full Stack Engineer](https://clearops.jobs.personio.com/job/2890612?language=en#apply) |
+| 2026-12-21 | 78 | Riskified | [Senior Backend Engineer – Connect Team](https://www.riskified.com/job-description/?gh_jid=8443767002) |
+| 2026-12-21 | 79 | Meld | [Senior Software Engineer – Backend](https://www.meld.io/careers#SSEB) |
+| 2026-12-21 | 83 | Körber | [Senior Java Backend Engineer – Kafka & Streaming (9764)](https://jobs.koerber.com/supplychain/job/Alg%C3%A9s-Analytics-Expert/1399426033/) |
+| 2026-12-21 | 88 | Feedzai | [Senior Software Engineer – Product](https://careers.feedzai.com/job_description/?gh_jid=8124467) |
+| 2026-12-26 | 21 | Thales | [Senior Java Software Engineer (R0347029)](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347029EXTERNALENGLOBAL/Senior-Java-Software-Engineer?utm_source=linkedin&utm_medium=phenom-feeds) |
+| 2026-12-26 | 22 | Thales | [Software Developer (R0347030)](https://careers.thalesgroup.com/global/en/job/R0347030/Software-Developer) |
+| 2026-12-26 | 23 | Thales | [Software Engineer – Air Traffic Control (R0321870)](https://careers.thalesgroup.com/global/en/job/R0321870/Software-Engineer-Air-Traffic-Control) |
+| 2026-12-26 | 35 | Sky Portugal | [Backend Developer (R0061171)](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Lisbon/Backend-Developer_R0061171?shared_id=ZDAxODBmZjEtZTZjNC00YjRmLTliMGUtNmYzYTc4Njc0N2Rm) |
+| 2026-12-27 | 37 | Volkswagen Group Services | [Backend Developer (25128)](https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/) |
+| 2026-12-27 | 63 | Siemens Mobility | [Senior Java Developer (526466)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/526466) |
+| 2026-12-27 | 65 | Siemens | [Senior Full Stack Developer – PKI Services (523443)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/523443) |
+| 2026-12-27 | 67 | BNP Paribas | [Senior Java Developer](https://bwelcome.hr.bnpparibas/en_US/externalcareers/JobDetails?jobId=116650&source=BNP+Paribas+website&src=JB-10800) |
+| 2026-12-27 | 95 | Siemens | [Senior AI Engineer (528771)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528771) |
+| 2026-12-28 | 62 | SIXT | [Software Engineer – Backend Java (REF18661T)](https://www.sixt.jobs/pt/jobs/21fc8ddf-d0f7-403f-b86e-e150fe17e649/apply) |
+| 2026-12-29 | 32 | Pictet Tech | [Full-Stack Senior (Angular & Java)](https://ptl.nicoka.com/public/jobs/1097-84dba554e95419e/) |
+| 2026-12-29 | 51 | Vodafone | [Senior Backend Developer (1425377833)](https://opportunities.vodafone.com/job/Lisboa-Senior-Backend-Developer/1425377833/) |
+
 ## Application plan for 2026-12-18
 
 1. **Mapped** — [Senior Java Software Engineer](https://ats.rippling.com/mapped/jobs/5a9265ae-151b-4bda-ad02-5c1af2234f6b) · [Tailored CV](output/pdf/mapped/Fanon_Jupkwo_Senior_Java_Software_Engineer_Mapped.pdf) · Applied 2026-12-19
