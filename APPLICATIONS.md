@@ -13,14 +13,14 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 | Metric | Count |
 | --- | ---: |
 | Tracked openings and leads | 143 |
-| Applications submitted | 39 |
-| Ongoing processes | 30 |
-| Awaiting a response after applying | 29 |
+| Applications submitted | 40 |
+| Ongoing processes | 31 |
+| Awaiting a response after applying | 30 |
 | At interview stage | 1 |
 | Open offers | 0 |
 | Finished processes | 9 |
 | Closed before applying | 8 |
-| To apply | 40 |
+| To apply | 39 |
 
 ## Applications awaiting a response after applying
 
@@ -59,6 +59,7 @@ Entries marked **Applied** in the Applications table, ordered by application dat
 | 2026-12-29 | 32 | Pictet Tech | [Full-Stack Senior (Angular & Java)](https://ptl.nicoka.com/public/jobs/1097-84dba554e95419e/) |
 | 2026-12-29 | 51 | Vodafone | [Senior Backend Developer (1425377833)](https://opportunities.vodafone.com/job/Lisboa-Senior-Backend-Developer/1425377833/) |
 | 2026-12-31 | 94 | EnBW | [Java Developer (25755)](https://careers.enbw.com/global/en/job/25755/Java-Developer-f-m-d) |
+| 2026-12-31 | 143 | Open-source.io listing | [Remote Senior Java or Kotlin Developer](https://open-source.io/jobs/remote-senior-java-or-kotlin-developer/) |
 
 ## Application plan for 2026-12-18
 
@@ -252,7 +253,7 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 140 | Filigran | [Senior Software Engineer – OpenCRQ](https://jobs.ashbyhq.com/filigran/159ba818-345b-4cc0-8c5f-a843de06a1fd) | Portugal listed. Vacancy and pay unconfirmed | — | Opening to verify | Open-source cybersecurity product. Confirm vacancy and stack | — | — |
 | 141 | BrainSource | [Java Software Developer (JOB-WP-1815)](https://brainsource.network/jobs/java-software-developer-hybrid-lisbon-portugal/) | Lisbon hybrid, two office days per week. Recruiter advertises up to €65,000 gross/year, paid over 14 months | — | Opening to verify | Confirm the iGaming vacancy is still accepting applications and check the salary band | — | — |
 | 142 | Elastic | [Principal Java Engineer – Distributed Systems, Serverless (8378139)](https://jobs.elastic.co/jobs/engineering/portugal/principal-java-engineer-distributed-systems-serverless-elasticsearch/8378139?gh_jid=8378139) | Remote from Portugal. [Reported pay](https://stillposted.com/salaries/software-engineering/portugal) of €67,000–€106,000/year | — | Stretch lead | Assess principal-level scope and distributed systems requirements | — | — |
-| 143 | Open-source.io listing | [Remote Senior Java or Kotlin Developer](https://open-source.io/jobs/remote-senior-java-or-kotlin-developer/) | International non-profit, named on first call. Fully remote, full-time fixed-term contract. USD 85,000 paid in local currency. Local work authorization required, no sponsorship | — | To apply | Highlight LCL Java modernization and microservices, HR AI PostgreSQL query tuning, automated tests, Docker, CI/CD, and review of AI-assisted changes. Confirm contract length on the first call. [Tailored CV](output/pdf/open-source-io/Fanon_Jupkwo_Remote_Senior_Java_Developer.pdf) | — | — |
+| 143 | Open-source.io listing | [Remote Senior Java or Kotlin Developer](https://open-source.io/jobs/remote-senior-java-or-kotlin-developer/) | International non-profit, named on first call. Fully remote, full-time fixed-term contract. USD 85,000 paid in local currency. Local work authorization required, no sponsorship | 2026-12-31 | Applied | Submitted the tailored CV and [motivation](output/pdf/open-source-io/MOTIVATION.md). Await response. Confirm contract length on the first call | — | [Tailored CV](output/pdf/open-source-io/Fanon_Jupkwo_Remote_Senior_Java_Developer.pdf) |
 
 **Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
