@@ -2,7 +2,7 @@
 
 **Tuesday 29 December and Wednesday 30 December 2026** · Times are Lisbon local time.
 
-**Alignerr Zara interview** · Thursday 31 December at **07:00** for Software Engineer – Backend.
+**Alignerr Zara interview** · Sunday 3 January 2027 at **07:00** for Software Engineer – Backend.
 
 **January goal** · Sign a contract by **31 January 2027**. Prioritize direct-hire senior Java and Spring Boot roles you can do from Lisbon. Run the Alignerr freelance process in parallel and confirm Portugal eligibility, availability for the advertised 15-hour weekly minimum, and the actual project start date before counting on it.
 
@@ -33,7 +33,7 @@ Accenture gave specific feedback about clarity and fluency in day-to-day communi
 | 14:00–14:30 | Review the [application tracker](../../../APPLICATIONS.md). Pick your first five January applications and two follow-ups. | Named next actions and dates. |
 | 18:00–18:20 | Check the invite, microphone, browser permissions, and connection. Set your alarm. Finish practice for the day. | Everything ready to join at 07:00. |
 
-**Thursday** · At 06:40, warm up with the intro once and recall the benchmark numbers. Join a few minutes early. Afterward, write down the questions you remember and log the next step.
+**Interview day (Sunday)** · At 06:40, warm up with the intro once and recall the benchmark numbers. Join a few minutes early. Afterward, write down the questions you remember and log the next step.
 
 ## Reusable spoken scripts
 
