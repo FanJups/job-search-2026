@@ -24,6 +24,8 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 
 ## Applications awaiting a response after applying
 
+Start sending follow-ups on Wednesday, 6 January 2027, in this order: Feedzai, Qim info, then Mercedes-Benz.io. Skip any company that replies before then.
+
 Entries marked **Applied** in the Applications table, ordered by application date (oldest first).
 
 | Applied | # | Company | Role |
