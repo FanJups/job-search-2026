@@ -6,6 +6,14 @@
 
 **January goal** · Sign a contract by **31 January 2027**. Prioritize direct-hire senior Java and Spring Boot roles you can do from Lisbon. Run the Alignerr freelance process in parallel and confirm Portugal eligibility, availability for the advertised 15-hour weekly minimum, and the actual project start date before counting on it.
 
+## Start here for every interview
+
+1. Paste the full job description into [Aced](https://www.aced.io/home) chat and ask for a detailed prep plan. Include the interview stage, date, and time available to prepare.
+2. Compare the plan with your tailored CV. Pick examples you can explain from experience and turn any gaps into practice questions.
+3. Use [Yoodli](https://app.yoodli.ai/home) to rehearse your introduction, project stories, and follow-up answers aloud. Use Aced for a mock that matches the interview stage.
+
+For Alignerr, start today by pasting the Software Engineer – Backend description into Aced. Ask it to prioritize Java backend engineering, testing, and evaluating AI-generated code ahead of the Zara interview on Monday at 08:00 Lisbon time.
+
 ## What to improve after the first interviews
 
 Accenture gave specific feedback about clarity and fluency in day-to-day communication. INSCALE said it chose other candidates and gave no individual reason. Practice answering the question in your first sentence, explaining your own contribution in plain English, and ending with a concrete result. Use your natural voice and review whether a listener could repeat the main point.
