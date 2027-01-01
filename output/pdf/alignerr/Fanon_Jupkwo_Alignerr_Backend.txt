@@ -1,0 +1,120 @@
+Fanon Jupkwo
+Senior Java Software Engineer | Spring Boot · Angular · Spring AI
+Spring Certified Professional · Open Source Contributor · JCP (Java Community Process) Associate Member · Tech Writer · Conference Speaker
+Lisboa, Portugal · +351 910 462 013 · jupsfan@gmail.com · linkedin.com/in/fanon-jupkwo · github.com/FanJups
+SUMMARY
+I'm a Senior Java Software Engineer and Spring Certified Professional with 7+ years of hands-on Java experience
+across banking, telecom, and R&D. I enjoy taking a feature from initial analysis through implementation, testing,
+and deployment. I build backend services with Java 21 and Spring Boot 4 on NevGiU HR AI. I used Codex to
+investigate a PostgreSQL query and verified the proposed partial index with a benchmark on 300,000 synthetic
+evaluations. Runtime fell from 1,315 ms to 197 ms.
+Open source is a foundation of modern software. I rely on open source to keep improving as an engineer, and
+I've contributed to Java projects since 2019. For JUnit Pioneer, an extension pack for JUnit 5, I authored
+ReplaceCamelCaseAndUnderscoreAndNumber to make test names easier to read when method names mix
+camel case, underscores, and numbers. The feature shipped in JUnit Pioneer 2.3.0.
+Pull Request #819 · Feature documentation
+I also share what I learn through technical writing, from setting up CI/CD for Spring Boot applications to helping
+developers get started with open-source contributions.
+Applying CI/CD to Java Apps Using Spring Boot - DZone | Open Source Driven Development - OSS Cameroon
+EXPERIENCE
+NevGiU HR AI Recruitment Manager hr.nevgiuai.com Nov 2025 - Present
+Software Engineer · Project started at the 2025 KLx Hackathon
+Built tenant-aware recruitment workflows in Java 21, Spring Boot 4, and Angular 19, including job-offer
+approval, bulk PDF CV import, recruiter access controls, and dashboard reporting.
+Built AI-assisted job drafting and candidate evaluation, plus RAG (Retrieval-Augmented Generation) for CV
+chat. Used Spring AI, OpenAI, and pgvector for cited answers and recruiter-scoped tools.
+Provisioned separate Ubuntu staging and production servers on OVHcloud, configured Docker Compose
+and Caddy, and set up dedicated SSH deployment accounts.
+Built GitHub Actions CI/CD to test the backend and frontend, publish commit-tagged images to GHCR,
+deploy to staging, and promote the same validated images to production. Added health checks,
+Cucumber/Playwright smoke tests, and rollback support.
+Cut a filtered dashboard query from 1,315 ms to 197 ms with a PostgreSQL partial index in a benchmark
+on 300,000 synthetic evaluations.
+Set up staging monitoring with Prometheus and Grafana to track HTTP response codes, JVM memory and
+garbage collection, and database connection pool usage.
+Stack · Java 21, JUnit 5 → 6, JUnit Pioneer 2.3.0 → 3.0.0-RC1, Spring Boot 4, Testcontainers, Spring Security, Spring AI 2.0.2, OpenAI,
+Angular 19, TypeScript, PostgreSQL 16/pgvector, Flyway, Redis 7.4, Docker Compose, GitHub Actions, GHCR, Caddy, Prometheus,
+Grafana, Shell scripting (Bash), BDD smoke tests: Gherkin, Cucumber (PicoContainer), Playwright, ClamAV 1.4, Tesseract OCR
+KLx, Crédit Agricole Group / LCL (Le Crédit Lyonnais) Jul 2023 - Nov 2026
+Java Software Engineer & Release Manager · Business Banking
+Updated Java calls to mainframe transactions in the transfer validation microservice for instant payments.
+Wrote unit and integration tests for Instant Payment and Verification of Payee workflows under EU
+Regulation 2024/886.
+Delivered a term-deposit interface for business customers and updated subscription flows for retail and
+wholesale services.
+Secured applications with a Content Security Policy header, certificate renewals, and CVE
+(Common Vulnerabilities and Exposures) protection.
+Coordinated production releases for business banking applications. Deployed applications to Kubernetes
+with Argo CD and released legacy WAR packages.
+Prevented active users from being logged out by capturing UI activity with JavaScript events and building
+a REST API that kept the session alive even when users hadn’t sent a request.
+Maintained and updated two Java web apps and one mobile backend API
+(outsourced frontend). All three called two microservices for transfer validation and record retention.
+Coordinated releases for Instant Payments and Payee Validation APIs on a separate network, confirming
+that the teams responsible for those APIs had deployed them to production before our release.
+Stack · Java 6/17, Spring Boot 3, JSP, JUnit 4, Maven, HTML5, CSS3, JavaScript, jQuery, LCL Framework, CICS, COBOL, Jira, Confluence,
+ServiceNow, Git, Git Bash, Windows PowerShell, GitLab, GitLab Pipelines, Kibana, Dynatrace, Jenkins, Kubernetes, Argo CD.
+
+Fanon Jupkwo · Senior Java Software Engineer
+EXPERIENCE
+Capgemini Engineering Mar 2022 - Jun 2023
+Java Software Engineer · CONNECT Data Flow Nov 2022 - Jun 2023
+Maintained an R&D data-flow application used by Airbus, Naval Group, and Dassault Systèmes.
+Implemented business logic, REST APIs, and UI views for concurrent flow limits and batch simulation
+estimates. Added unit and integration tests.
+Added pagination, filtering, and sorting to operational views and implemented session timeout handling
+across browser tabs.
+Stack · Java 11, Spring Boot 3, Spring Security, JUnit 5, Mockito, Gradle 8, Thymeleaf, WebSocket, RabbitMQ, MySQL,
+Oracle Database, GitLab
+Java Software Engineer · Bouygues Telecom Mar 2022 - Nov 2022
+Worked on a 50-person backend, frontend, and QA team. Implemented and unit-tested subscription
+management features from architects’ specifications. Integrated Spotify, Netflix, and Google APIs so
+customers could access those services.
+Stack · Java 8/11, EasyMock, PowerMock, Maven, custom Spring-based framework, MySQL, Jenkins, Sonar, Jira, Git, GitLab
+OPEN SOURCE EXPERIENCE github.com/FanJups Software anyone can inspect, use, modify, and share.
+JUnit Pioneer · JUnit 5 extension pack · Java Software Engineer Feature documentation Nov 2023 - Present
+Authored ReplaceCamelCaseAndUnderscoreAndNumber, a JUnit 5 display-name generator for test methods
+that combine camel case, underscores, and numbers. Released in JUnit Pioneer 2.3.0. Pull Request #819
+Stack · Java 21, Gradle 9, JUnit 5 → 6, GitHub Actions
+Google Mug · Java Software Engineer View commits Jun 2020 - Present
+Standardized Maven module names and POM configuration, and updated Git ignore rules.
+Stack · Java 8, Maven 3, JUnit 5, GitHub Actions
+Pi4J · Java Software Engineer Pull Request #612 Dec 2025 - Present
+Migrated the Raspberry Pi GPIO library from Maven 3 to Maven 4 and adopted POM 4.1.0, parent version
+inference, and automatic submodule discovery.
+Stack · Java 21, Maven 3 → 4, JUnit 5, GitHub Actions
+Open Source Society Cameroon View commits Nov 2019 - Present
+Java Software Engineer, Maintainer & Board Member
+Co-developed js-generator, a tool that converts HTML into JavaScript, with a six-engineer team. The project
+includes a reusable library, REST API, web app, CLI, and desktop app.
+Stack · Java 8 → 11 → 17 → 21, Spring Boot 3 → 4, Maven 3 → 4, JUnit 5, JUnit Pioneer 2.3.0, GitHub Actions
+CERTIFICATION
+Spring Certified Professional 2023 · VMware
+PUBLICATIONS
+Open Source Driven Development · Open Source Society Cameroon, 2024
+Applying CI/CD to Java Apps Using Spring Boot · DZone, 2019
+EDUCATION
+Télécom Paris · Big Data Fundamentals, MOOC · 2019
+ESIGELEC · Bachelor’s degree in Computer Science · 2013-2014
+PrépaVogt · Preparatory School · 2011-2013
+LANGUAGES
+French (native) · English (advanced) · Portuguese (beginner)
+
+LINKS
+tel:+351910462013
+mailto:jupsfan@gmail.com
+https://linkedin.com/in/fanon-jupkwo/
+https://github.com/FanJups
+https://hr.nevgiuai.com/
+https://www.credly.com/badges/30bf6fa8-49a0-4797-8e92-ec5925446896/public_url
+https://github.com/junit-pioneer/junit-pioneer/pull/819/changes
+https://junit-pioneer.org/docs/replace-camelcase-and-underscore-and-number/
+https://dzone.com/articles/applying-cicd-to-java-apps-using-spring-boot
+https://blog.osscameroon.com/posts/open-source-driven-development
+https://junit-pioneer.org/
+https://github.com/osscameroon/js-generator
+https://github.com/Pi4J/pi4j
+https://github.com/google/mug
+https://github.com/google/mug/commits?author=FanJups
+https://github.com/Pi4J/pi4j/pull/612
+https://github.com/osscameroon/js-generator/commits?author=FanJups
