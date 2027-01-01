@@ -2,7 +2,7 @@
 
 [Software Engineer – Backend posting](https://www.alignerr.com/jobs/d4e72406-684b-452b-ab70-e98e2b2bafb5) · [Tailored CV](Fanon_Jupkwo_Alignerr_Backend.pdf)
 
-**Interview:** Sunday, 3 January 2027 at 7:00 a.m. Lisbon time.
+**Interview:** Monday, 4 January 2027 at 8:00 a.m. Lisbon time.
 
 Focus on Java backend engineering and how you verify AI-generated code. Explain what you noticed, what you changed, and how you verified it.
 
@@ -75,8 +75,8 @@ In Yoodli, ask for a voice mock for a Java backend code evaluation role. Ask it 
 
 On playback, check whether you answered directly in the first sentence, distinguished your work from the model’s, and gave concrete evidence. Re-record the two weakest answers once. If time allows, use [Aced](https://www.aced.io/home) for a software engineering system design mock and practice explaining an assumption, a trade-off, and a test.
 
-### 6. Rehearse your closing and prepare for 07:00
+### 6. Rehearse your closing and prepare for 08:00
 
 Thanks for the conversation. I enjoyed walking through how I review backend changes and verify that they behave correctly. I’d be interested in bringing that approach to Alignerr’s backend evaluations.
 
-The evening before, check the invitation, microphone, and browser permissions. At 06:40 Lisbon time, say the introduction once and recall three anchors: 1,315 ms to 197 ms, JUnit Pioneer 2.3.0, and idempotency key plus database constraint. Join a few minutes early.
+The evening before, check the invitation, microphone, and browser permissions. At 07:40 Lisbon time, say the introduction once and recall three anchors: 1,315 ms to 197 ms, JUnit Pioneer 2.3.0, and idempotency key plus database constraint. Join a few minutes early.

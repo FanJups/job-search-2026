@@ -2,7 +2,7 @@
 
 **Tuesday 29 December and Wednesday 30 December 2026** · Times are Lisbon local time.
 
-**Alignerr Zara interview** · Sunday 3 January 2027 at **07:00** for Software Engineer – Backend.
+**Alignerr Zara interview** · Monday 4 January 2027 at **08:00** for Software Engineer – Backend.
 
 **January goal** · Sign a contract by **31 January 2027**. Prioritize direct-hire senior Java and Spring Boot roles you can do from Lisbon. Run the Alignerr freelance process in parallel and confirm Portugal eligibility, availability for the advertised 15-hour weekly minimum, and the actual project start date before counting on it.
 
@@ -31,9 +31,9 @@ Accenture gave specific feedback about clarity and fluency in day-to-day communi
 | 09:30–10:15 | Run an Aced system design mock. Practice clarifying requirements and explaining a trade-off aloud. After the mock, explain how you’d make a Spring Boot create endpoint safe to retry. | A clear explanation of the database constraint, transaction boundary, and concurrent retry test. |
 | 10:30–11:00 | Replay your weakest two answers. Redo each once. Practice the default intro and closing with a human recruiter in mind. | Short, reusable versions for January interviews. |
 | 14:00–14:30 | Review the [application tracker](../../../APPLICATIONS.md). Pick your first five January applications and two follow-ups. | Named next actions and dates. |
-| 18:00–18:20 | Check the invite, microphone, browser permissions, and connection. Set your alarm. Finish practice for the day. | Everything ready to join at 07:00. |
+| 18:00–18:20 | Check the invite, microphone, browser permissions, and connection. Set your alarm. Finish practice for the day. | Everything ready to join at 08:00. |
 
-**Interview day (Sunday)** · At 06:40, warm up with the intro once and recall the benchmark numbers. Join a few minutes early. Afterward, write down the questions you remember and log the next step.
+**Interview day (Monday)** · At 07:40, warm up with the intro once and recall the benchmark numbers. Join a few minutes early. Afterward, write down the questions you remember and log the next step.
 
 ## Reusable spoken scripts
 
