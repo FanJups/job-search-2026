@@ -12,7 +12,7 @@ Calculated from the Applications table, one row per opening. Ongoing processes i
 
 | Metric | Count |
 | --- | ---: |
-| Tracked openings and leads | 143 |
+| Tracked openings and leads | 144 |
 | Applications submitted | 40 |
 | Ongoing processes | 32 |
 | Awaiting a response after applying | 31 |
@@ -255,8 +255,9 @@ Add one row per opening. Put the job posting link on the role title and link the
 | 141 | BrainSource | [Java Software Developer (JOB-WP-1815)](https://brainsource.network/jobs/java-software-developer-hybrid-lisbon-portugal/) | Lisbon hybrid, two office days per week. Recruiter advertises up to €65,000 gross/year, paid over 14 months | — | Opening to verify | Confirm the iGaming vacancy is still accepting applications and check the salary band | — | — |
 | 142 | Elastic | [Principal Java Engineer – Distributed Systems, Serverless (8378139)](https://jobs.elastic.co/jobs/engineering/portugal/principal-java-engineer-distributed-systems-serverless-elasticsearch/8378139?gh_jid=8378139) | Remote from Portugal. [Reported pay](https://stillposted.com/salaries/software-engineering/portugal) of €67,000–€106,000/year | — | Stretch lead | Assess principal-level scope and distributed systems requirements | — | — |
 | 143 | Open-source.io listing | [Remote Senior Java or Kotlin Developer](https://open-source.io/jobs/remote-senior-java-or-kotlin-developer/) | [George Mason](https://uk.linkedin.com/in/georgemason-os) (OpenSource co-founder), [Harry Ramsden](https://uk.linkedin.com/in/harry-ramsden-44b3b2105) (OpenSource co-founder and recruitment lead). International non-profit, named on first call. Fully remote, full-time fixed-term contract. USD 85,000 paid in local currency. Local work authorization required, no sponsorship | 2026-12-31 | Applied | Submitted the tailored CV and [motivation](output/pdf/open-source-io/MOTIVATION.md). Sent George a LinkedIn invite mentioning my application for the Remote Senior Java or Kotlin Developer role and my legacy Java and instant payments work at LCL. Also sent Harry a LinkedIn invite mentioning my Remote Senior Java or Kotlin Developer application and my legacy Java and instant payments work at LCL. Await response. Confirm contract length on the first call | — | [Tailored CV](output/pdf/open-source-io/Fanon_Jupkwo_Remote_Senior_Java_Developer.pdf) |
+| 144 | Arrows Group | Java Engineer contract for an undisclosed streaming client | Jack Woodard (Head of Talent Solutions). Six months, up to €390/day, Lisbon hybrid with two office days per week | — | Recruiter outreach received | Recruiter emailed on 2027-01-01. Interview process underway. Requires 5+ years of commercial Java. CI/CD, Kubernetes, and TDD preferred. Replied to Jack by email thanking him for reaching out and saying I was all ears. Sent a follow-up email proposing Tuesday, 5 January 2027 at 10:00 a.m. Lisbon time for a call. Await confirmation | — | — |
 
-**Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
+**Status options:** To apply · Monitor · Stretch lead · Opening to verify · Talent pool planned · Recruiter outreach planned · Recruiter outreach received · LinkedIn invite sent · LinkedIn invite accepted · Applied · First interview scheduled · First interview completed · Recruiter screen · Technical interview · Final interview · Offer · Rejected · Withdrawn · Closed
 
 ## Job search sites
 
@@ -322,6 +323,10 @@ Use this section when an application needs more detail than one row. Copy the bl
 ### PrimeIT
 
 - 2026-12-29 at 15:00: Met with Nicole Silvestre from PrimeIT. She will follow up with opportunities.
+
+### Smart Consulting
+
+- 2027-01-04, 10:30–11:00 Lisbon time. Microsoft Teams meeting scheduled with Inês Monteiro Reyntjens.
 
 ### Company / role
 
