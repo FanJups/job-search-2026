@@ -6,6 +6,8 @@
 
 Focus on Java backend engineering and how you verify AI-generated code. Explain what you noticed, what you changed, and how you verified it.
 
+**Interview label:** L3+ Software Engineering. The questions below are practice prompts based on the backend role and your CV.
+
 ## 45-second introduction
 
 Hi, I’m Fanon, a Spring Certified Senior Java Software Engineer based in Lisbon. I have over seven years of hands-on Java experience, starting with open-source contributions in 2019. At LCL, I worked on instant payments, wrote unit and integration tests, and coordinated production releases. I’m now building NevGiU HR AI with Java 21 and Spring Boot 4. I use Codex to investigate issues and draft changes, then review the diff and verify the behavior myself. I’m interested in this role because it combines backend engineering with evaluating AI-generated code and explaining what makes a solution reliable.
@@ -27,6 +29,19 @@ I’d flag that a timeout leaves the client unsure whether the record was create
 I’d have the client send an idempotency key and reuse it on retries. On the backend, I’d enforce a unique database constraint on the client and key, and save the key and the new record in the same transaction. A retry with the same key and payload would return the original result. If the same key came back with a different payload, I’d return a conflict.
 
 I’d use Spring Boot integration tests with PostgreSQL in Testcontainers. First, I’d let a request succeed, ignore its response, and retry it with the same key. Then I’d send two requests concurrently with the same key. In both tests, I’d verify that exactly one record was created and both requests got the same record ID.
+
+## L3+ technical practice
+
+Take 60–90 seconds per question. State your decision, explain the trade-off, then say how you would verify it.
+
+| Practice question | Points to cover |
+| --- | --- |
+| Why did a partial index help the HR AI dashboard query? | A partial index covers rows matching its predicate. Explain how the dashboard filter implies that predicate, then compare the before-and-after plans and timings. Report 1,315 ms to 197 ms on 300,000 synthetic evaluations. Mention write and storage costs when discussing the trade-off. |
+| Where would you put the transaction boundary for a retry-safe Spring Boot endpoint? | Persist the idempotency key and the record in one database transaction. Enforce uniqueness per client and key. After a conflict, read the committed result without continuing in a failed transaction. Test concurrent retries and reuse of the key with a different payload. |
+| An upstream payment API times out. Should you retry? | First determine whether the operation is safe to repeat and whether the outcome is known. For an ambiguous payment result, use an idempotency key or check the operation status before resubmitting. Test a timeout after upstream success. |
+| How would you split functionality out of a legacy Java application? | Pick one business capability with a clear boundary. Map its dependencies, document the API contract, and establish tests before switching traffic. Explain how you would observe the rollout and roll back. Use LCL for context and present the migration as a proposed design. |
+| How do you know an AI-generated test is meaningful? | Read the assertion and confirm it targets the reported bug. Run it against the original code or deliberately reintroduce the defect, then verify it fails for the expected reason. Use the JUnit Pioneer identifier-preservation example. |
+| An AI-generated patch fixes the bug but edits unrelated files. How do you review it? | Ask for a focused diff, check input validation and failure paths, and verify the actual test commands and results. Report working behavior and any unsupported claims separately. |
 
 ## Detailed rehearsal plan
 
